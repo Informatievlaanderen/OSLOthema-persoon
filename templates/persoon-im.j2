@@ -33,12 +33,33 @@
 
 
 {% block summary %}
-<p>
-Het Implementatiemodel MAGDA-Persoon is gebaseerd op het <a href=""https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis/>Applicatieprofiel OSLO Persoon</a> om de <a href="https://vlaamseoverheid.atlassian.net/wiki/spaces/MG/pages/1093927442/Persoon.GeefPersoon-02.02">persoonsdiensten van MAGDA</a> to omsluiten volgens deze OSLO datastandaard.
-</p>
-<p>
-De persoonsdiensten laat de afnemer toe de actuele gegevens van een persoon op te halen, dit op basis van het INSZ-nummer van deze persoon. Eens de afnemer de request gelanceerd heeft, wordt de vraag doorgestuurd naar het Rijksregister of de Kruispuntbank van de Sociale Zekerheid (KSZ). Dit is afhankelijk van de machtigingen van de afnemer en de bronkeuze in de vraag.
-</p>
+<p>Het implementatiemodel MAGDA-Persoon beschrijft de kenmerken van in het Rijksregister of de KSZ opgeslagen Personen.</p>
+<p>Het model is gebaseerd op het <a href="https://data.vlaanderen.be/doc/applicatieprofiel/persoon-basis/">applicatieprofiel OSLO Persoon</a>, dat op zich een voortzetting is van <a href="https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/">SEMIC Person</a>.</p>
+<p>Voor het implementatiemodel werd een <a href="https://implementatie.data.vlaanderen.be/ns/magda/persoon/">vocabularium</a> gemaakt voor de nieuwe termen.</p>
+<p>De gegevens in het Rijksregister, gerangschikt in en verspreid over zogenaamde informatietypes zijn in dit model gegroepeerd al naargelang de persoonskenmerken betrekking hebben op:</p>
+<ul>
+<li>Identiteit</li>
+<li>Biografie</li>
+<li>Verblijf</li>
+<li>Nationaliteit</li>
+<li>Familiale relaties</li>
+<li>Juridische positie</li>
+<li>Sociaaleconomische positie</li>
+<li>Gezondheid</li>
+<li>Administratieve registratie</li>
+</ul>
+<p>Ze werden daartoe uitgewerkt als:</p>
+<ul>
+<li>Eigenschap</li>
+<li>Relatie</li>
+<li>Gebeurtenis</li>
+<li>Toestand</li>
+<li>Hoedanigheid</li>
+<li>Recht of verplichting</li>
+<li>Registratie</li>
+</ul>
+<p>Meer detail over welke informatietypes mappen op welke klassen en/of attributen of associaties zijn te vinden in het <a href="https://github.com/Informatievlaanderen/OSLOthema-persoon/blob/master/resources/OSLO-Persoon-MAGDA-IM/Implementatiemodel%20Magda%202.one">modelleerrapport</a>.</p>
+<p>Historiek is voorzien op het niveau van de kenmerken van de Persoon in plaats van op de Persoon zelf.</p>
 {% endblock %}
 
 {% block swagger %}
