@@ -1,0 +1,248 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT206 Status dossier (K1) (v1)"@nl;
+    skos:definition "Codelijst van de statussen van het dossier (code K1) in Informatie Type 206 'Procedure voor de verzoekers om internationale bescherming'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:notation "Asielstatus-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT206 Status dossier (K1)"@nl;
+    skos:definition "Codelijst van de statussen van het dossier (code K1) in Informatie Type 206 'Procedure voor de verzoekers om internationale bescherming'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT206>;
+    skos:notation "Asielstatus";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/00> a skos:Concept;
+    skos:prefLabel "Asielaanvraag gedaan of geregistreerd"@nl;
+    skos:definition "De asielaanvraag is gedaan of geregistreerd bij Bureau R. De code K2 bepaalt welke van beide van toepassing is."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/01> a skos:Concept;
+    skos:prefLabel "Asielaanvraag ingediend"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/10> a skos:Concept;
+    skos:prefLabel "Beslissing oude asielprocedure"@nl;
+    skos:definition "Beslissing in de asielprocedure die van toepassing was vóór 1 juni 2007."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/11> a skos:Concept;
+    skos:prefLabel "Advies gegeven door het CGVS"@nl;
+    skos:definition "Advies van het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen in de procedure van vóór 1 juni 1993."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/12> a skos:Concept;
+    skos:prefLabel "Beslissing nieuwe asielprocedure"@nl;
+    skos:definition "Beslissing in de asielprocedure die van toepassing is vanaf 1 juni 2007."@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/13> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - via de post (DVZ)"@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/14> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - rechtstreeks (DVZ)"@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/15> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - per fax (DVZ)"@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/16> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing door de betrokken instantie"@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/17> a skos:Concept;
+    skos:prefLabel "Intrekking"@nl;
+    skos:definition "De beslissing is ingetrokken."@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/18> a skos:Concept;
+    skos:prefLabel "Schrapping"@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/20> a skos:Concept;
+    skos:prefLabel "Niet-schorsend beroep ingediend"@nl;
+    skos:definition "Er is een niet-schorsend beroep ingediend waardoor het bevel tot verlaten van het grondgebied geldig blijft."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/22> a skos:Concept;
+    skos:prefLabel "Schorsend beroep ingediend"@nl;
+    skos:definition "Er is een schorsend beroep ingediend waardoor het bevel tot verlaten van het grondgebied wordt opgeschort."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/30> a skos:Concept;
+    skos:prefLabel "Asielzoeker heeft het grondgebied verlaten"@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/40> a skos:Concept;
+    skos:prefLabel "Afstand van de asielaanvraag"@nl;
+    skos:definition "De asielzoeker heeft afstand gedaan van zijn asielaanvraag."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/45> a skos:Concept;
+    skos:prefLabel "Onbeperkt verblijf - asielaanvraag zonder voorwerp"@nl;
+    skos:definition "De aanvraag of het beroep is zonder voorwerp geworden omdat de persoon na het toestaan van zijn definitief verblijf niet liet weten de procedure te willen voortzetten (artikel 55)."@nl;
+    skos:notation "45";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/50> a skos:Concept;
+    skos:prefLabel "Uitstel van maatregel"@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/60> a skos:Concept;
+    skos:prefLabel "Ontsnapping"@nl;
+    skos:definition "De persoon is ontsnapt uit een gesloten instelling."@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/80> a skos:Concept;
+    skos:prefLabel "Procedure (Raad van State en Raad voor Vreemdelingenbetwistingen)"@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT206 Status dossier (K1)'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT206> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT206"@nl;
+    skos:definition "Codelijst van Informatie Type 206 'Procedure voor de verzoekers om internationale bescherming'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT206";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/00> a skos:Concept;
+    skos:prefLabel "Asielaanvraag gedaan of geregistreerd"@nl;
+    skos:definition "De asielaanvraag is gedaan of geregistreerd bij Bureau R. De code K2 bepaalt welke van beide van toepassing is."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/01> a skos:Concept;
+    skos:prefLabel "Asielaanvraag ingediend"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/10> a skos:Concept;
+    skos:prefLabel "Beslissing oude asielprocedure"@nl;
+    skos:definition "Beslissing in de asielprocedure die van toepassing was vóór 1 juni 2007."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/11> a skos:Concept;
+    skos:prefLabel "Advies gegeven door het CGVS"@nl;
+    skos:definition "Advies van het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen in de procedure van vóór 1 juni 1993."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/12> a skos:Concept;
+    skos:prefLabel "Beslissing nieuwe asielprocedure"@nl;
+    skos:definition "Beslissing in de asielprocedure die van toepassing is vanaf 1 juni 2007."@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/13> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - via de post (DVZ)"@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/14> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - rechtstreeks (DVZ)"@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/15> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing - per fax (DVZ)"@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/16> a skos:Concept;
+    skos:prefLabel "Kennisgeving van de beslissing door de betrokken instantie"@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/17> a skos:Concept;
+    skos:prefLabel "Intrekking"@nl;
+    skos:definition "De beslissing is ingetrokken."@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/18> a skos:Concept;
+    skos:prefLabel "Schrapping"@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/20> a skos:Concept;
+    skos:prefLabel "Niet-schorsend beroep ingediend"@nl;
+    skos:definition "Er is een niet-schorsend beroep ingediend waardoor het bevel tot verlaten van het grondgebied geldig blijft."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/22> a skos:Concept;
+    skos:prefLabel "Schorsend beroep ingediend"@nl;
+    skos:definition "Er is een schorsend beroep ingediend waardoor het bevel tot verlaten van het grondgebied wordt opgeschort."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/30> a skos:Concept;
+    skos:prefLabel "Asielzoeker heeft het grondgebied verlaten"@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/40> a skos:Concept;
+    skos:prefLabel "Afstand van de asielaanvraag"@nl;
+    skos:definition "De asielzoeker heeft afstand gedaan van zijn asielaanvraag."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/45> a skos:Concept;
+    skos:prefLabel "Onbeperkt verblijf - asielaanvraag zonder voorwerp"@nl;
+    skos:definition "De aanvraag of het beroep is zonder voorwerp geworden omdat de persoon na het toestaan van zijn definitief verblijf niet liet weten de procedure te willen voortzetten (artikel 55)."@nl;
+    skos:notation "45";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/50> a skos:Concept;
+    skos:prefLabel "Uitstel van maatregel"@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/60> a skos:Concept;
+    skos:prefLabel "Ontsnapping"@nl;
+    skos:definition "De persoon is ontsnapt uit een gesloten instelling."@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/80> a skos:Concept;
+    skos:prefLabel "Procedure (Raad van State en Raad voor Vreemdelingenbetwistingen)"@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/concept/IT206/Asielstatus/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT206 Status dossier (K1)'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT206/Asielstatus>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT206>.

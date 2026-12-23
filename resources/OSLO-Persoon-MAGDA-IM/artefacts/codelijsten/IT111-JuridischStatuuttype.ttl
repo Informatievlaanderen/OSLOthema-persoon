@@ -1,0 +1,194 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111 JuridischStatuuttype (v1)"@nl;
+    skos:definition "Codelijst van de juridische statuten van de persoon in Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:notation "JuridischStatuuttype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111 JuridischStatuuttype"@nl;
+    skos:definition "Codelijst van de juridische statuten van de persoon in Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT111>;
+    skos:notation "JuridischStatuuttype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/50> a skos:Concept;
+    skos:prefLabel "Ontvoogd"@nl;
+    skos:definition "De niet-gehuwde minderjarige is ontvoogd."@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/61> a skos:Concept;
+    skos:prefLabel "Verlengde minderjarigheid"@nl;
+    skos:definition "De persoon is geplaatst onder het statuut van verlengde minderjarigheid. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "61";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/62> a skos:Concept;
+    skos:prefLabel "Hersteld in zijn rechten"@nl;
+    skos:definition "De persoon is hersteld in zijn rechten. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "62";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/63> a skos:Concept;
+    skos:prefLabel "Onbekwaam verklaard"@nl;
+    skos:definition "De persoon is onbekwaam verklaard. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "63";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/65> a skos:Concept;
+    skos:prefLabel "Ten huize afgezonderd"@nl;
+    skos:definition "De persoon is ten huize afgezonderd. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "65";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/67> a skos:Concept;
+    skos:prefLabel "Geplaatst in een instelling"@nl;
+    skos:definition "De persoon is geplaatst in een instelling. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "67";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/68> a skos:Concept;
+    skos:prefLabel "Onder voorlopige bewindvoering"@nl;
+    skos:definition "De persoon staat onder voorlopige bewindvoering. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "68";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/69> a skos:Concept;
+    skos:prefLabel "Bijstand gerechtelijk raadsman"@nl;
+    skos:definition "De persoon wordt bijgestaan door een gerechtelijk raadsman. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "69";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/70> a skos:Concept;
+    skos:prefLabel "Onder bescherming"@nl;
+    skos:definition "De persoon staat onder rechterlijke bescherming. Deze code is sinds 2 juli 2026 geblokkeerd en vervangen door de codes 71 tot en met 74, maar blijft zichtbaar in bestaande dossiers."@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/71> a skos:Concept;
+    skos:prefLabel "Onder bescherming - niet authentiseren en niet handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich niet authentiseren en niet handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "71";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/72> a skos:Concept;
+    skos:prefLabel "Onder bescherming - niet authentiseren maar wel handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich niet authentiseren maar wel handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "72";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/73> a skos:Concept;
+    skos:prefLabel "Onder bescherming - authentiseren maar niet handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich authentiseren maar niet handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "73";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/74> a skos:Concept;
+    skos:prefLabel "Onder bescherming - authentiseren en handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich authentiseren en handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "74";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT111 JuridischStatuuttype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT111> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111"@nl;
+    skos:definition "Codelijst van Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT111";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/50> a skos:Concept;
+    skos:prefLabel "Ontvoogd"@nl;
+    skos:definition "De niet-gehuwde minderjarige is ontvoogd."@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/61> a skos:Concept;
+    skos:prefLabel "Verlengde minderjarigheid"@nl;
+    skos:definition "De persoon is geplaatst onder het statuut van verlengde minderjarigheid. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "61";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/62> a skos:Concept;
+    skos:prefLabel "Hersteld in zijn rechten"@nl;
+    skos:definition "De persoon is hersteld in zijn rechten. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "62";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/63> a skos:Concept;
+    skos:prefLabel "Onbekwaam verklaard"@nl;
+    skos:definition "De persoon is onbekwaam verklaard. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "63";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/65> a skos:Concept;
+    skos:prefLabel "Ten huize afgezonderd"@nl;
+    skos:definition "De persoon is ten huize afgezonderd. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "65";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/67> a skos:Concept;
+    skos:prefLabel "Geplaatst in een instelling"@nl;
+    skos:definition "De persoon is geplaatst in een instelling. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "67";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/68> a skos:Concept;
+    skos:prefLabel "Onder voorlopige bewindvoering"@nl;
+    skos:definition "De persoon staat onder voorlopige bewindvoering. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "68";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/69> a skos:Concept;
+    skos:prefLabel "Bijstand gerechtelijk raadsman"@nl;
+    skos:definition "De persoon wordt bijgestaan door een gerechtelijk raadsman. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "69";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/70> a skos:Concept;
+    skos:prefLabel "Onder bescherming"@nl;
+    skos:definition "De persoon staat onder rechterlijke bescherming. Deze code is sinds 2 juli 2026 geblokkeerd en vervangen door de codes 71 tot en met 74, maar blijft zichtbaar in bestaande dossiers."@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/71> a skos:Concept;
+    skos:prefLabel "Onder bescherming - niet authentiseren en niet handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich niet authentiseren en niet handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "71";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/72> a skos:Concept;
+    skos:prefLabel "Onder bescherming - niet authentiseren maar wel handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich niet authentiseren maar wel handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "72";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/73> a skos:Concept;
+    skos:prefLabel "Onder bescherming - authentiseren maar niet handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich authentiseren maar niet handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "73";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/74> a skos:Concept;
+    skos:prefLabel "Onder bescherming - authentiseren en handtekenen"@nl;
+    skos:definition "De persoon staat onder bescherming en mag zich authentiseren en handtekenen met de elektronische identiteitskaart."@nl;
+    skos:notation "74";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/concept/IT111/JuridischStatuuttype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT111 JuridischStatuuttype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT111>.

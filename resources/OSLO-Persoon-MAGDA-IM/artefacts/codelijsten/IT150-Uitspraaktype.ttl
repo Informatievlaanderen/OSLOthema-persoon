@@ -1,0 +1,62 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT150 Uitspraaktype (v1)"@nl;
+    skos:definition "Codelijst van de types gerechtelijke beslissing in Informatie Type 150 'Plaats en datum van overlijden'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>;
+    skos:notation "Uitspraaktype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT150 Uitspraaktype"@nl;
+    skos:definition "Codelijst van de types gerechtelijke beslissing in Informatie Type 150 'Plaats en datum van overlijden'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT150>;
+    skos:notation "Uitspraaktype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/v1/1> a skos:Concept;
+    skos:prefLabel "Gerechtelijke beslissing tot verklaring van overlijden"@nl;
+    skos:definition "Het overlijden is vastgesteld in een gerechtelijke beslissing tot verklaring van overlijden."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/v1/2> a skos:Concept;
+    skos:prefLabel "Beslissing tot verbetering van de akte van de burgerlijke stand"@nl;
+    skos:definition "De akte van de burgerlijke stand is verbeterd, meer bepaald omdat het bewijs is geleverd dat de overleden verklaarde persoon nog in leven is."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT150 Uitspraaktype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT150> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT150"@nl;
+    skos:definition "Codelijst van Informatie Type 150 'Plaats en datum van overlijden'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT150";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/1> a skos:Concept;
+    skos:prefLabel "Gerechtelijke beslissing tot verklaring van overlijden"@nl;
+    skos:definition "Het overlijden is vastgesteld in een gerechtelijke beslissing tot verklaring van overlijden."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/2> a skos:Concept;
+    skos:prefLabel "Beslissing tot verbetering van de akte van de burgerlijke stand"@nl;
+    skos:definition "De akte van de burgerlijke stand is verbeterd, meer bepaald omdat het bewijs is geleverd dat de overleden verklaarde persoon nog in leven is."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>.
+<https://data.vlaanderen.be/id/concept/IT150/Uitspraaktype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT150 Uitspraaktype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT150/Uitspraaktype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT150>.

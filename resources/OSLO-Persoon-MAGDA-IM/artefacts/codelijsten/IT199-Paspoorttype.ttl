@@ -1,0 +1,112 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Paspoorttype (v1)"@nl;
+    skos:definition "Codelijst van de paspoorttypes op basis van de initialen van het paspoortnummer in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:notation "Paspoorttype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Paspoorttype"@nl;
+    skos:definition "Codelijst van de paspoorttypes op basis van de initialen van het paspoortnummer in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "Paspoorttype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/LD> a skos:Concept;
+    skos:prefLabel "Dienstpaspoort"@nl;
+    skos:notation "LD";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/LA> a skos:Concept;
+    skos:prefLabel "Diplomatiek paspoort"@nl;
+    skos:notation "LA";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/CE> a skos:Concept;
+    skos:prefLabel "Voorlopig paspoort"@nl;
+    skos:notation "CE";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/EA-EH> a skos:Concept;
+    skos:prefLabel "Paspoort"@nl;
+    skos:definition "Het paspoortnummer begint met EA tot en met EH."@nl;
+    skos:notation "EA-EH";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/A> a skos:Concept;
+    skos:prefLabel "Reisdocument voor vluchtelingen"@nl;
+    skos:notation "A";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/B> a skos:Concept;
+    skos:prefLabel "Reisdocument voor vreemdelingen"@nl;
+    skos:notation "B";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/C> a skos:Concept;
+    skos:prefLabel "Reisdocument voor staatlozen"@nl;
+    skos:definition "Het nummer begint met C of bestaat uitsluitend uit cijfers."@nl;
+    skos:notation "C";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Paspoorttype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT199> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199"@nl;
+    skos:definition "Codelijst van Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT199";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/LD> a skos:Concept;
+    skos:prefLabel "Dienstpaspoort"@nl;
+    skos:notation "LD";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/LA> a skos:Concept;
+    skos:prefLabel "Diplomatiek paspoort"@nl;
+    skos:notation "LA";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/CE> a skos:Concept;
+    skos:prefLabel "Voorlopig paspoort"@nl;
+    skos:notation "CE";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/EA-EH> a skos:Concept;
+    skos:prefLabel "Paspoort"@nl;
+    skos:definition "Het paspoortnummer begint met EA tot en met EH."@nl;
+    skos:notation "EA-EH";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/A> a skos:Concept;
+    skos:prefLabel "Reisdocument voor vluchtelingen"@nl;
+    skos:notation "A";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/B> a skos:Concept;
+    skos:prefLabel "Reisdocument voor vreemdelingen"@nl;
+    skos:notation "B";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/C> a skos:Concept;
+    skos:prefLabel "Reisdocument voor staatlozen"@nl;
+    skos:definition "Het nummer begint met C of bestaat uitsluitend uit cijfers."@nl;
+    skos:notation "C";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/concept/IT199/Paspoorttype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Paspoorttype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199>.

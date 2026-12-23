@@ -1,0 +1,410 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120 Rechtbank (v1)"@nl;
+    skos:definition "Codelijst van de rechtbanken die een vonnis over de burgerlijke staat uitspraken in Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:notation "Rechtbank-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120 Rechtbank"@nl;
+    skos:definition "Codelijst van de rechtbanken die een vonnis over de burgerlijke staat uitspraken in Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120>;
+    skos:notation "Rechtbank";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/0> a skos:Concept;
+    skos:prefLabel "Onbepaald"@nl;
+    skos:definition "Het type rechtbank is onbepaald. Te gebruiken vanaf 1 april 2014, samen met een rechtbankcode van de FOD Justitie uit deze codelijst."@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/1> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg"@nl;
+    skos:definition "Het vonnis is uitgesproken door een rechtbank van eerste aanleg. Te gebruiken vóór 1 april 2014, samen met de NIS-code van de gemeente waar het vonnis is uitgesproken."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/2> a skos:Concept;
+    skos:prefLabel "Beroep"@nl;
+    skos:definition "Het vonnis is uitgesproken in beroep. Te gebruiken vóór 1 april 2014, samen met de NIS-code van de gemeente waar het vonnis is uitgesproken."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/230101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Antwerpen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/230102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Mechelen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/230103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Turnhout"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/230201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Limburg, afdeling Hasselt"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/230202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Limburg, afdeling Tongeren"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/330100> a skos:Concept;
+    skos:prefLabel "Nederlandstalige rechtbank van eerste aanleg Brussel"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/330200> a skos:Concept;
+    skos:prefLabel "Franstalige rechtbank van eerste aanleg Brussel"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330200";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/330500> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Leuven"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330500";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/330600> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Waals-Brabant"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330600";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Gent"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Dendermonde"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Oudenaarde"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Brugge"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Ieper"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430203> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Kortrijk"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430203";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/430204> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Veurne"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430204";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530100> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Eupen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Luik"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Hoei"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530203> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Verviers"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530203";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530301> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Aarlen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530301";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530302> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Marche-en-Famenne"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530302";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530303> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Neufchâteau"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530303";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530401> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Namen, afdeling Namen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530401";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/530402> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Namen, afdeling Dinant"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530402";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/630101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Charleroi"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/630102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Bergen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/630103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Doornik"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT120 Rechtbank'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT120> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120"@nl;
+    skos:definition "Codelijst van Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT120";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/0> a skos:Concept;
+    skos:prefLabel "Onbepaald"@nl;
+    skos:definition "Het type rechtbank is onbepaald. Te gebruiken vanaf 1 april 2014, samen met een rechtbankcode van de FOD Justitie uit deze codelijst."@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/1> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg"@nl;
+    skos:definition "Het vonnis is uitgesproken door een rechtbank van eerste aanleg. Te gebruiken vóór 1 april 2014, samen met de NIS-code van de gemeente waar het vonnis is uitgesproken."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/2> a skos:Concept;
+    skos:prefLabel "Beroep"@nl;
+    skos:definition "Het vonnis is uitgesproken in beroep. Te gebruiken vóór 1 april 2014, samen met de NIS-code van de gemeente waar het vonnis is uitgesproken."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/230101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Antwerpen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/230102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Mechelen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/230103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Antwerpen, afdeling Turnhout"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/230201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Limburg, afdeling Hasselt"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/230202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Limburg, afdeling Tongeren"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "230202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/330100> a skos:Concept;
+    skos:prefLabel "Nederlandstalige rechtbank van eerste aanleg Brussel"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/330200> a skos:Concept;
+    skos:prefLabel "Franstalige rechtbank van eerste aanleg Brussel"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330200";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/330500> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Leuven"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330500";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/330600> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Waals-Brabant"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "330600";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Gent"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Dendermonde"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Oost-Vlaanderen, afdeling Oudenaarde"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Brugge"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Ieper"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430203> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Kortrijk"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430203";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/430204> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg West-Vlaanderen, afdeling Veurne"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "430204";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530100> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Eupen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530201> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Luik"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530201";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530202> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Hoei"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530202";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530203> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luik, afdeling Verviers"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530203";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530301> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Aarlen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530301";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530302> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Marche-en-Famenne"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530302";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530303> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Luxemburg, afdeling Neufchâteau"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530303";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530401> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Namen, afdeling Namen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530401";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/530402> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Namen, afdeling Dinant"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "530402";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/630101> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Charleroi"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630101";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/630102> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Bergen"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630102";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/630103> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg Henegouwen, afdeling Doornik"@nl;
+    skos:definition "Rechtbankcode van de FOD Justitie voor de rechtbank die het vonnis uitsprak. Te gebruiken vanaf 1 april 2014."@nl;
+    skos:notation "630103";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/concept/IT120/Rechtbank/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT120 Rechtbank'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Rechtbank>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120>.

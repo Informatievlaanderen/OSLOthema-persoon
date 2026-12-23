@@ -1,0 +1,698 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT031 Nationaliteitsverwervingstype (v1)"@nl;
+    skos:definition "Codelijst van de Nationaliteitsverwervingstypeen van de Belgische nationaliteit in Informatie Type 031 'Nationaliteit'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:notation "Nationaliteitsverwervingstype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT031 Nationaliteitsverwervingstype"@nl;
+    skos:definition "Codelijst van de Nationaliteitsverwervingstypeen van de Belgische nationaliteit in Informatie Type 031 'Nationaliteit'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT031>;
+    skos:notation "Nationaliteitsverwervingstype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/00> a skos:Concept;
+    skos:prefLabel "Niet vermeld"@nl;
+    skos:definition "De Nationaliteitsverwervingstype van de nationaliteit is niet vermeld."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/10> a skos:Concept;
+    skos:prefLabel "Door geboorte"@nl;
+    skos:definition "Belg door geboorte, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/11> a skos:Concept;
+    skos:prefLabel "Geboren in België - Belgische ouder"@nl;
+    skos:definition "Geboren in België uit een Belgische ouder (artikel 8, § 1, 1°)."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/12> a skos:Concept;
+    skos:prefLabel "Geboren in België - geadopteerd door een Belg"@nl;
+    skos:definition "Geboren in België en geadopteerd door een Belg (artikel 9, 1°)."@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/13> a skos:Concept;
+    skos:prefLabel "Geboren in België - staatloze"@nl;
+    skos:definition "Geboren in België en staatloos (artikel 10, eerste lid)."@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/14> a skos:Concept;
+    skos:prefLabel "Geboren in België - vondeling"@nl;
+    skos:definition "Vondeling die verondersteld wordt in België geboren te zijn (artikel 10, tweede lid)."@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/15> a skos:Concept;
+    skos:prefLabel "Geboren in België - verklaring ouder of adoptant"@nl;
+    skos:definition "Geboren in België, waarbij een in België geboren ouder of adoptant een verklaring tot toekenning van de Belgische nationaliteit heeft afgelegd (artikel 11)."@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/16> a skos:Concept;
+    skos:prefLabel "Geboren in België - ouder geboren in België (vanaf 1992)"@nl;
+    skos:definition "Geboren in België uit een ouder die zelf in België geboren is en er in de tien jaar vóór de geboorte vijf jaar zijn hoofdverblijf had (artikel 11, eerste lid)."@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/17> a skos:Concept;
+    skos:prefLabel "Geboren in België - adoptant geboren in België (vanaf 1992)"@nl;
+    skos:definition "Geboren in België en geadopteerd door een vreemdeling die zelf in België geboren is en er in de tien jaar vóór de adoptie vijf jaar zijn hoofdverblijf had (artikel 11, tweede lid)."@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/18> a skos:Concept;
+    skos:prefLabel "Geboren in België - verklaring vóór 12 jaar (vanaf 1992)"@nl;
+    skos:definition "Geboren in België, waarbij de ouders of adoptanten vóór de twaalfde verjaardag van het kind een verklaring tot toekenning hebben afgelegd (artikel 11bis, § 1)."@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/19> a skos:Concept;
+    skos:prefLabel "Geboren in België - eigen verklaring vanaf 18 jaar"@nl;
+    skos:definition "Geboren in België, er sedert de geboorte gehuisvest en vanaf 18 jaar zelf een nationaliteitsverklaring afgelegd (artikel 12bis, § 1)."@nl;
+    skos:notation "19";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/20> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - door afstamming"@nl;
+    skos:definition "Belg door afstamming en geboren in het buitenland, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/21> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - vader geboren in België"@nl;
+    skos:definition "Geboren in het buitenland uit een Belgische vader die in België geboren is (artikel 8, § 1, 2°, a)."@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/22> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - moeder geboren in België"@nl;
+    skos:definition "Geboren in het buitenland uit een Belgische moeder die in België geboren is (artikel 8, § 1, 2°, a)."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/23> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - verklaring Belgische ouder"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische ouder die binnen vijf jaar na de geboorte een verklaring tot toekenning heeft afgelegd (artikel 8, § 1, 2°, b)."@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/24> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - Belgische vader zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische vader, waarbij het kind geen andere nationaliteit bezit of behoudt tot 18 jaar of ontvoogding (artikel 8, § 1, 2°, c)."@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/25> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - Belgische moeder zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische moeder, waarbij het kind geen andere nationaliteit bezit of behoudt tot 18 jaar of ontvoogding (artikel 8, § 1, 2°, c)."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/26> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - adoptant geboren in België"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een Belg die in België geboren is (artikel 9, 2°, a)."@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/27> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - verklaring adoptant"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een in het buitenland geboren Belg die binnen vijf jaar na de adoptie een verklaring tot toekenning heeft afgelegd (artikel 9, 2°, b)."@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/28> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - geadopteerd zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een in het buitenland geboren Belg, waarbij het kind geen andere nationaliteit bezit (artikel 9, 2°, c)."@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/29> a skos:Concept;
+    skos:prefLabel "Verklaring van behoud van de nationaliteit (vanaf 1995)"@nl;
+    skos:definition "Verklaring van behoud van de Belgische nationaliteit, te gebruiken vanaf 1 januari 1995 (artikel 22, § 1, 5°)."@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/30> a skos:Concept;
+    skos:prefLabel "Naturalisatie"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door naturalisatie (artikel 19)."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/31> a skos:Concept;
+    skos:prefLabel "Geboren in België - ouder geboren in België (vanaf 2013)"@nl;
+    skos:definition "Geboren in België uit een ouder die zelf in België geboren is en er in de tien jaar vóór de geboorte vijf jaar zijn hoofdverblijf had, met uitwerking vanaf 1 januari 2013 (artikel 11, § 1, 1°)."@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/32> a skos:Concept;
+    skos:prefLabel "Geboren in België - adoptant geboren in België (vanaf 2013)"@nl;
+    skos:definition "Geboren in België en geadopteerd door een vreemdeling die zelf in België geboren is en er in de tien jaar vóór de adoptie vijf jaar zijn hoofdverblijf had, met uitwerking vanaf 1 januari 2013 (artikel 11, § 1, 2°)."@nl;
+    skos:notation "32";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/33> a skos:Concept;
+    skos:prefLabel "Belg door verklaring van de ouders"@nl;
+    skos:definition "Geboren in België, waarbij de ouders of adoptanten vóór de twaalfde verjaardag van het kind een verklaring tot toekenning hebben afgelegd, met uitwerking vanaf 1 januari 2013 (artikel 11, § 2)."@nl;
+    skos:notation "33";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/35> a skos:Concept;
+    skos:prefLabel "Naturalisatie - buitengewone verdienste"@nl;
+    skos:definition "Naturalisatie van een persoon die aan België buitengewone verdiensten heeft bewezen of kan bewijzen (artikel 19, § 1)."@nl;
+    skos:notation "35";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/36> a skos:Concept;
+    skos:prefLabel "Naturalisatie - staatloze"@nl;
+    skos:definition "Naturalisatie van een meerderjarige staatloze die minstens twee jaar wettelijk in België verblijft (artikel 19, § 2)."@nl;
+    skos:notation "36";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/40> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - geboren in België"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling die in België geboren is en er sedert de geboorte wettelijk verblijft (artikel 12bis, § 1, 1°)."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/41> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - economische participatie"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die zijn taalkennis, maatschappelijke integratie en economische participatie bewijst (artikel 12bis, § 1, 2°)."@nl;
+    skos:notation "41";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/42> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - huwelijk met Belg of ouder van Belgisch kind"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die zijn taalkennis en maatschappelijke integratie bewijst en gehuwd is met een Belg of ouder is van een minderjarig Belgisch kind (artikel 12bis, § 1, 3°)."@nl;
+    skos:notation "42";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/43> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - handicap, invaliditeit of pensioen"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die door een handicap of invaliditeit niet kan werken of de pensioenleeftijd heeft bereikt (artikel 12bis, § 1, 4°)."@nl;
+    skos:notation "43";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/44> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - tien jaar wettelijk verblijf"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met tien jaar wettelijk verblijf die zijn taalkennis en deelname aan het leven van zijn onthaalgemeenschap bewijst (artikel 12bis, § 1, 5°)."@nl;
+    skos:notation "44";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/45> a skos:Concept;
+    skos:prefLabel "Verklaarde nationaliteit"@nl;
+    skos:definition "De nationaliteit van de vreemdeling is geregistreerd op basis van een verklaring, zonder voorlegging van een geldig paspoort of geldige identiteitskaart."@nl;
+    skos:notation "45";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/50> a skos:Concept;
+    skos:prefLabel "Door huwelijk"@nl;
+    skos:definition "Belg door huwelijk, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/51> a skos:Concept;
+    skos:prefLabel "Verklaring ingevolge huwelijk"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen op verklaring ingevolge huwelijk (artikel 16)."@nl;
+    skos:notation "51";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/60> a skos:Concept;
+    skos:prefLabel "Nationaliteitskeuze"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door nationaliteitskeuze (artikelen 13 tot 15)."@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/65> a skos:Concept;
+    skos:prefLabel "Collectief effect"@nl;
+    skos:definition "Belg door het collectief effect van een akte (artikel 12)."@nl;
+    skos:notation "65";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/66> a skos:Concept;
+    skos:prefLabel "Collectief effect (vanaf 2013)"@nl;
+    skos:definition "Belg door het collectief effect van een akte, met uitwerking vanaf 1 januari 2013 (artikel 12)."@nl;
+    skos:notation "66";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/70> a skos:Concept;
+    skos:prefLabel "Herkrijging"@nl;
+    skos:definition "De Belgische nationaliteit is herkregen (artikel 24)."@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/71> a skos:Concept;
+    skos:prefLabel "Herkrijging (vanaf 2013)"@nl;
+    skos:definition "De Belgische nationaliteit is herkregen, met uitwerking vanaf 1 januari 2013 (artikel 24)."@nl;
+    skos:notation "71";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/80> a skos:Concept;
+    skos:prefLabel "Behoud van de Belgische nationaliteit"@nl;
+    skos:definition "De persoon behoudt de Belgische nationaliteit."@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/81> a skos:Concept;
+    skos:prefLabel "Artikel 5 van het KB van 14 december 1932"@nl;
+    skos:definition "Niet-ontvoogde minderjarige die Belg is geworden doordat de ouder met het hoederecht vrijwillig de Belgische nationaliteit verkreeg of herkreeg."@nl;
+    skos:notation "81";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/82> a skos:Concept;
+    skos:prefLabel "Door verklaring (KB van 14 december 1932)"@nl;
+    skos:definition "Belg door verklaring volgens artikel 15 van het koninklijk besluit van 14 december 1932."@nl;
+    skos:notation "82";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/85> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - eigen verklaring vanaf 18 jaar"@nl;
+    skos:definition "Geboren in het buitenland en vanaf 18 jaar zelf een nationaliteitsverklaring afgelegd, terwijl een ouder Belg was (artikel 12bis, § 1, 2°). Te gebruiken met een informatiedatum tot en met 31 mei 2007."@nl;
+    skos:notation "85";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/86> a skos:Concept;
+    skos:prefLabel "Verklaring na zeven jaar hoofdverblijf (tot 27 december 2006)"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met minstens zeven jaar hoofdverblijf in België en een verblijf van onbeperkte duur (artikel 12bis, § 1, 3°). Te gebruiken met een informatiedatum tot en met 27 december 2006."@nl;
+    skos:notation "86";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/87> a skos:Concept;
+    skos:prefLabel "Verklaring van vreemdeling met Belgische ouder of adoptant"@nl;
+    skos:definition "Verklaring van een vreemdeling waarvan een ouder of adoptant de Belgische nationaliteit bezit (artikel 12bis, § 1, 2°). Te gebruiken met een informatiedatum vanaf 1 juni 2007."@nl;
+    skos:notation "87";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/88> a skos:Concept;
+    skos:prefLabel "Verklaring na zeven jaar wettelijk verblijf (vanaf 28 december 2006)"@nl;
+    skos:definition "Verklaring van een vreemdeling met zeven jaar hoofdverblijf in België gedekt door een wettelijk verblijf (artikel 12bis, § 1, 3°). Te gebruiken met een informatiedatum vanaf 28 december 2006."@nl;
+    skos:notation "88";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/90> a skos:Concept;
+    skos:prefLabel "Bijzonder geval"@nl;
+    skos:definition "Bijzonder geval waarvoor aanvullende informatie vereist is."@nl;
+    skos:notation "90";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/91> a skos:Concept;
+    skos:prefLabel "Bezit van staat"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door bezit van de staat van Belg (artikel 17)."@nl;
+    skos:notation "91";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/92> a skos:Concept;
+    skos:prefLabel "Verklaring van behoud van de nationaliteit (vanaf 2013)"@nl;
+    skos:definition "Verklaring van behoud van de Belgische nationaliteit, met uitwerking vanaf 1 januari 2013 (artikel 22, § 1, 5°)."@nl;
+    skos:notation "92";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/95> a skos:Concept;
+    skos:prefLabel "Vervallenverklaring van de Belgische nationaliteit"@nl;
+    skos:definition "De persoon is van de Belgische nationaliteit vervallen verklaard (artikel 23). Te gebruiken met een informatiedatum vanaf 28 december 2006."@nl;
+    skos:notation "95";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/96> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - bedrieglijke handelwijze"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een bedrieglijke handelwijze (artikel 23, § 1, 1°)."@nl;
+    skos:notation "96";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/97> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - inbreuk binnen 10 jaar"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een inbreuk binnen tien jaar na het bekomen van de nationaliteit (artikel 23/1, § 1, 1°)."@nl;
+    skos:notation "97";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/98> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - inbreuk binnen 5 jaar"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een inbreuk binnen vijf jaar na het bekomen van de nationaliteit (artikel 23/1, § 1, 2°)."@nl;
+    skos:notation "98";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/99> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - schijnhuwelijk"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit doordat het huwelijk nietig is verklaard wegens schijnhuwelijk (artikel 23/1, § 1, 3°)."@nl;
+    skos:notation "99";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT031 Nationaliteitsverwervingstype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT031> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT031"@nl;
+    skos:definition "Codelijst van Informatie Type 031 'Nationaliteit'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT031";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/00> a skos:Concept;
+    skos:prefLabel "Niet vermeld"@nl;
+    skos:definition "De Nationaliteitsverwervingstype van de nationaliteit is niet vermeld."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/10> a skos:Concept;
+    skos:prefLabel "Door geboorte"@nl;
+    skos:definition "Belg door geboorte, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/11> a skos:Concept;
+    skos:prefLabel "Geboren in België - Belgische ouder"@nl;
+    skos:definition "Geboren in België uit een Belgische ouder (artikel 8, § 1, 1°)."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/12> a skos:Concept;
+    skos:prefLabel "Geboren in België - geadopteerd door een Belg"@nl;
+    skos:definition "Geboren in België en geadopteerd door een Belg (artikel 9, 1°)."@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/13> a skos:Concept;
+    skos:prefLabel "Geboren in België - staatloze"@nl;
+    skos:definition "Geboren in België en staatloos (artikel 10, eerste lid)."@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/14> a skos:Concept;
+    skos:prefLabel "Geboren in België - vondeling"@nl;
+    skos:definition "Vondeling die verondersteld wordt in België geboren te zijn (artikel 10, tweede lid)."@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/15> a skos:Concept;
+    skos:prefLabel "Geboren in België - verklaring ouder of adoptant"@nl;
+    skos:definition "Geboren in België, waarbij een in België geboren ouder of adoptant een verklaring tot toekenning van de Belgische nationaliteit heeft afgelegd (artikel 11)."@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/16> a skos:Concept;
+    skos:prefLabel "Geboren in België - ouder geboren in België (vanaf 1992)"@nl;
+    skos:definition "Geboren in België uit een ouder die zelf in België geboren is en er in de tien jaar vóór de geboorte vijf jaar zijn hoofdverblijf had (artikel 11, eerste lid)."@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/17> a skos:Concept;
+    skos:prefLabel "Geboren in België - adoptant geboren in België (vanaf 1992)"@nl;
+    skos:definition "Geboren in België en geadopteerd door een vreemdeling die zelf in België geboren is en er in de tien jaar vóór de adoptie vijf jaar zijn hoofdverblijf had (artikel 11, tweede lid)."@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/18> a skos:Concept;
+    skos:prefLabel "Geboren in België - verklaring vóór 12 jaar (vanaf 1992)"@nl;
+    skos:definition "Geboren in België, waarbij de ouders of adoptanten vóór de twaalfde verjaardag van het kind een verklaring tot toekenning hebben afgelegd (artikel 11bis, § 1)."@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/19> a skos:Concept;
+    skos:prefLabel "Geboren in België - eigen verklaring vanaf 18 jaar"@nl;
+    skos:definition "Geboren in België, er sedert de geboorte gehuisvest en vanaf 18 jaar zelf een nationaliteitsverklaring afgelegd (artikel 12bis, § 1)."@nl;
+    skos:notation "19";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/20> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - door afstamming"@nl;
+    skos:definition "Belg door afstamming en geboren in het buitenland, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/21> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - vader geboren in België"@nl;
+    skos:definition "Geboren in het buitenland uit een Belgische vader die in België geboren is (artikel 8, § 1, 2°, a)."@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/22> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - moeder geboren in België"@nl;
+    skos:definition "Geboren in het buitenland uit een Belgische moeder die in België geboren is (artikel 8, § 1, 2°, a)."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/23> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - verklaring Belgische ouder"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische ouder die binnen vijf jaar na de geboorte een verklaring tot toekenning heeft afgelegd (artikel 8, § 1, 2°, b)."@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/24> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - Belgische vader zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische vader, waarbij het kind geen andere nationaliteit bezit of behoudt tot 18 jaar of ontvoogding (artikel 8, § 1, 2°, c)."@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/25> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - Belgische moeder zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland uit een in het buitenland geboren Belgische moeder, waarbij het kind geen andere nationaliteit bezit of behoudt tot 18 jaar of ontvoogding (artikel 8, § 1, 2°, c)."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/26> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - adoptant geboren in België"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een Belg die in België geboren is (artikel 9, 2°, a)."@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/27> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - verklaring adoptant"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een in het buitenland geboren Belg die binnen vijf jaar na de adoptie een verklaring tot toekenning heeft afgelegd (artikel 9, 2°, b)."@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/28> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - geadopteerd zonder andere nationaliteit"@nl;
+    skos:definition "Geboren in het buitenland en geadopteerd door een in het buitenland geboren Belg, waarbij het kind geen andere nationaliteit bezit (artikel 9, 2°, c)."@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/29> a skos:Concept;
+    skos:prefLabel "Verklaring van behoud van de nationaliteit (vanaf 1995)"@nl;
+    skos:definition "Verklaring van behoud van de Belgische nationaliteit, te gebruiken vanaf 1 januari 1995 (artikel 22, § 1, 5°)."@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/30> a skos:Concept;
+    skos:prefLabel "Naturalisatie"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door naturalisatie (artikel 19)."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/31> a skos:Concept;
+    skos:prefLabel "Geboren in België - ouder geboren in België (vanaf 2013)"@nl;
+    skos:definition "Geboren in België uit een ouder die zelf in België geboren is en er in de tien jaar vóór de geboorte vijf jaar zijn hoofdverblijf had, met uitwerking vanaf 1 januari 2013 (artikel 11, § 1, 1°)."@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/32> a skos:Concept;
+    skos:prefLabel "Geboren in België - adoptant geboren in België (vanaf 2013)"@nl;
+    skos:definition "Geboren in België en geadopteerd door een vreemdeling die zelf in België geboren is en er in de tien jaar vóór de adoptie vijf jaar zijn hoofdverblijf had, met uitwerking vanaf 1 januari 2013 (artikel 11, § 1, 2°)."@nl;
+    skos:notation "32";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/33> a skos:Concept;
+    skos:prefLabel "Belg door verklaring van de ouders"@nl;
+    skos:definition "Geboren in België, waarbij de ouders of adoptanten vóór de twaalfde verjaardag van het kind een verklaring tot toekenning hebben afgelegd, met uitwerking vanaf 1 januari 2013 (artikel 11, § 2)."@nl;
+    skos:notation "33";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/35> a skos:Concept;
+    skos:prefLabel "Naturalisatie - buitengewone verdienste"@nl;
+    skos:definition "Naturalisatie van een persoon die aan België buitengewone verdiensten heeft bewezen of kan bewijzen (artikel 19, § 1)."@nl;
+    skos:notation "35";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/36> a skos:Concept;
+    skos:prefLabel "Naturalisatie - staatloze"@nl;
+    skos:definition "Naturalisatie van een meerderjarige staatloze die minstens twee jaar wettelijk in België verblijft (artikel 19, § 2)."@nl;
+    skos:notation "36";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/40> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - geboren in België"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling die in België geboren is en er sedert de geboorte wettelijk verblijft (artikel 12bis, § 1, 1°)."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/41> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - economische participatie"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die zijn taalkennis, maatschappelijke integratie en economische participatie bewijst (artikel 12bis, § 1, 2°)."@nl;
+    skos:notation "41";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/42> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - huwelijk met Belg of ouder van Belgisch kind"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die zijn taalkennis en maatschappelijke integratie bewijst en gehuwd is met een Belg of ouder is van een minderjarig Belgisch kind (artikel 12bis, § 1, 3°)."@nl;
+    skos:notation "42";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/43> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - handicap, invaliditeit of pensioen"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met vijf jaar wettelijk verblijf die door een handicap of invaliditeit niet kan werken of de pensioenleeftijd heeft bereikt (artikel 12bis, § 1, 4°)."@nl;
+    skos:notation "43";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/44> a skos:Concept;
+    skos:prefLabel "Belg door verklaring - tien jaar wettelijk verblijf"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met tien jaar wettelijk verblijf die zijn taalkennis en deelname aan het leven van zijn onthaalgemeenschap bewijst (artikel 12bis, § 1, 5°)."@nl;
+    skos:notation "44";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/45> a skos:Concept;
+    skos:prefLabel "Verklaarde nationaliteit"@nl;
+    skos:definition "De nationaliteit van de vreemdeling is geregistreerd op basis van een verklaring, zonder voorlegging van een geldig paspoort of geldige identiteitskaart."@nl;
+    skos:notation "45";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/50> a skos:Concept;
+    skos:prefLabel "Door huwelijk"@nl;
+    skos:definition "Belg door huwelijk, met een informatiedatum vóór 1 januari 1985."@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/51> a skos:Concept;
+    skos:prefLabel "Verklaring ingevolge huwelijk"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen op verklaring ingevolge huwelijk (artikel 16)."@nl;
+    skos:notation "51";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/60> a skos:Concept;
+    skos:prefLabel "Nationaliteitskeuze"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door nationaliteitskeuze (artikelen 13 tot 15)."@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/65> a skos:Concept;
+    skos:prefLabel "Collectief effect"@nl;
+    skos:definition "Belg door het collectief effect van een akte (artikel 12)."@nl;
+    skos:notation "65";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/66> a skos:Concept;
+    skos:prefLabel "Collectief effect (vanaf 2013)"@nl;
+    skos:definition "Belg door het collectief effect van een akte, met uitwerking vanaf 1 januari 2013 (artikel 12)."@nl;
+    skos:notation "66";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/70> a skos:Concept;
+    skos:prefLabel "Herkrijging"@nl;
+    skos:definition "De Belgische nationaliteit is herkregen (artikel 24)."@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/71> a skos:Concept;
+    skos:prefLabel "Herkrijging (vanaf 2013)"@nl;
+    skos:definition "De Belgische nationaliteit is herkregen, met uitwerking vanaf 1 januari 2013 (artikel 24)."@nl;
+    skos:notation "71";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/80> a skos:Concept;
+    skos:prefLabel "Behoud van de Belgische nationaliteit"@nl;
+    skos:definition "De persoon behoudt de Belgische nationaliteit."@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/81> a skos:Concept;
+    skos:prefLabel "Artikel 5 van het KB van 14 december 1932"@nl;
+    skos:definition "Niet-ontvoogde minderjarige die Belg is geworden doordat de ouder met het hoederecht vrijwillig de Belgische nationaliteit verkreeg of herkreeg."@nl;
+    skos:notation "81";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/82> a skos:Concept;
+    skos:prefLabel "Door verklaring (KB van 14 december 1932)"@nl;
+    skos:definition "Belg door verklaring volgens artikel 15 van het koninklijk besluit van 14 december 1932."@nl;
+    skos:notation "82";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/85> a skos:Concept;
+    skos:prefLabel "Geboren in het buitenland - eigen verklaring vanaf 18 jaar"@nl;
+    skos:definition "Geboren in het buitenland en vanaf 18 jaar zelf een nationaliteitsverklaring afgelegd, terwijl een ouder Belg was (artikel 12bis, § 1, 2°). Te gebruiken met een informatiedatum tot en met 31 mei 2007."@nl;
+    skos:notation "85";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/86> a skos:Concept;
+    skos:prefLabel "Verklaring na zeven jaar hoofdverblijf (tot 27 december 2006)"@nl;
+    skos:definition "Verklaring van een meerderjarige vreemdeling met minstens zeven jaar hoofdverblijf in België en een verblijf van onbeperkte duur (artikel 12bis, § 1, 3°). Te gebruiken met een informatiedatum tot en met 27 december 2006."@nl;
+    skos:notation "86";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/87> a skos:Concept;
+    skos:prefLabel "Verklaring van vreemdeling met Belgische ouder of adoptant"@nl;
+    skos:definition "Verklaring van een vreemdeling waarvan een ouder of adoptant de Belgische nationaliteit bezit (artikel 12bis, § 1, 2°). Te gebruiken met een informatiedatum vanaf 1 juni 2007."@nl;
+    skos:notation "87";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/88> a skos:Concept;
+    skos:prefLabel "Verklaring na zeven jaar wettelijk verblijf (vanaf 28 december 2006)"@nl;
+    skos:definition "Verklaring van een vreemdeling met zeven jaar hoofdverblijf in België gedekt door een wettelijk verblijf (artikel 12bis, § 1, 3°). Te gebruiken met een informatiedatum vanaf 28 december 2006."@nl;
+    skos:notation "88";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/90> a skos:Concept;
+    skos:prefLabel "Bijzonder geval"@nl;
+    skos:definition "Bijzonder geval waarvoor aanvullende informatie vereist is."@nl;
+    skos:notation "90";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/91> a skos:Concept;
+    skos:prefLabel "Bezit van staat"@nl;
+    skos:definition "De Belgische nationaliteit is verkregen door bezit van de staat van Belg (artikel 17)."@nl;
+    skos:notation "91";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/92> a skos:Concept;
+    skos:prefLabel "Verklaring van behoud van de nationaliteit (vanaf 2013)"@nl;
+    skos:definition "Verklaring van behoud van de Belgische nationaliteit, met uitwerking vanaf 1 januari 2013 (artikel 22, § 1, 5°)."@nl;
+    skos:notation "92";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/95> a skos:Concept;
+    skos:prefLabel "Vervallenverklaring van de Belgische nationaliteit"@nl;
+    skos:definition "De persoon is van de Belgische nationaliteit vervallen verklaard (artikel 23). Te gebruiken met een informatiedatum vanaf 28 december 2006."@nl;
+    skos:notation "95";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/96> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - bedrieglijke handelwijze"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een bedrieglijke handelwijze (artikel 23, § 1, 1°)."@nl;
+    skos:notation "96";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/97> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - inbreuk binnen 10 jaar"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een inbreuk binnen tien jaar na het bekomen van de nationaliteit (artikel 23/1, § 1, 1°)."@nl;
+    skos:notation "97";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/98> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - inbreuk binnen 5 jaar"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit door een inbreuk binnen vijf jaar na het bekomen van de nationaliteit (artikel 23/1, § 1, 2°)."@nl;
+    skos:notation "98";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/99> a skos:Concept;
+    skos:prefLabel "Verlies van de Belgische nationaliteit - schijnhuwelijk"@nl;
+    skos:definition "Verlies van de Belgische nationaliteit doordat het huwelijk nietig is verklaard wegens schijnhuwelijk (artikel 23/1, § 1, 3°)."@nl;
+    skos:notation "99";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/concept/IT031/Nationaliteitsverwervingstype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT031 Nationaliteitsverwervingstype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT031/Nationaliteitsverwervingstype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT031>.

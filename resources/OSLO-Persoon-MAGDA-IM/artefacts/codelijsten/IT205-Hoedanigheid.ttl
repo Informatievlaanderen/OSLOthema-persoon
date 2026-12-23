@@ -1,0 +1,86 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT205 Hoedanigheidtype (v1)"@nl;
+    skos:definition "Codelijst van de hoedanigheden van de persoon in Informatie Type 205 'Hoedanigheidtype van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:notation "Hoedanigheidtype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT205 Hoedanigheidtype"@nl;
+    skos:definition "Codelijst van de hoedanigheden van de persoon in Informatie Type 205 'Hoedanigheidtype van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT205>;
+    skos:notation "Hoedanigheidtype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/v1/1> a skos:Concept;
+    skos:prefLabel "Asielzoeker"@nl;
+    skos:definition "De persoon is asielzoeker. Van toepassing in het wachtregister en het vreemdelingenregister."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/v1/2> a skos:Concept;
+    skos:prefLabel "Kind of echtgenoot van asielzoeker"@nl;
+    skos:definition "De persoon is een kind of echtgenoot van een asielzoeker. Van toepassing in het wachtregister en het vreemdelingenregister."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/v1/3> a skos:Concept;
+    skos:prefLabel "Ontheemde"@nl;
+    skos:definition "De persoon is ontheemd. Van toepassing in het vreemdelingenregister."@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/v1/4> a skos:Concept;
+    skos:prefLabel "Ontheemde en asielzoeker"@nl;
+    skos:definition "De persoon is ontheemd en asielzoeker. Van toepassing in het vreemdelingenregister."@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT205 Hoedanigheidtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT205> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT205"@nl;
+    skos:definition "Codelijst van Informatie Type 205 'Hoedanigheidtype van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT205";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/1> a skos:Concept;
+    skos:prefLabel "Asielzoeker"@nl;
+    skos:definition "De persoon is asielzoeker. Van toepassing in het wachtregister en het vreemdelingenregister."@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/2> a skos:Concept;
+    skos:prefLabel "Kind of echtgenoot van asielzoeker"@nl;
+    skos:definition "De persoon is een kind of echtgenoot van een asielzoeker. Van toepassing in het wachtregister en het vreemdelingenregister."@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/3> a skos:Concept;
+    skos:prefLabel "Ontheemde"@nl;
+    skos:definition "De persoon is ontheemd. Van toepassing in het vreemdelingenregister."@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/4> a skos:Concept;
+    skos:prefLabel "Ontheemde en asielzoeker"@nl;
+    skos:definition "De persoon is ontheemd en asielzoeker. Van toepassing in het vreemdelingenregister."@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/concept/IT205/Hoedanigheidtype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT205 Hoedanigheidtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT205/Hoedanigheidtype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT205>.

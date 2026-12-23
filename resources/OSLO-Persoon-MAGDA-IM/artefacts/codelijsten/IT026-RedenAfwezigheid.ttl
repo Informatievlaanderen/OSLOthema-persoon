@@ -1,157 +1,158 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT026 Reden tijdelijke afwezigheid (v1)"@nl;
     skos:definition "Codelijst van de redenen om tijdelijk afwezig te zijn in Informatie Type 026 'Tijdelijke Afwezigheid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
     skos:notation "RedenAfwezigheid-v1".
 <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT026 Reden tijdelijke afwezigheid"@nl;
     skos:definition "Codelijst van de redenen om tijdelijk afwezig te zijn in Informatie Type 026 'Tijdelijke Afwezigheid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026>;
-    skos:notation "RedenAfwezigheid".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT026>;
+    skos:notation "RedenAfwezigheid";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/10> a skos:Concept;
     skos:prefLabel "Tijdelijke afwezigheid"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/11> a skos:Concept;
     skos:prefLabel "Therapie en/of medische hulpverlening"@nl;
+    skos:notation "11";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "11".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/12> a skos:Concept;
     skos:prefLabel "Hechtenis"@nl;
+    skos:notation "12";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "12".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/13> a skos:Concept;
     skos:prefLabel "Geplaatst in instelling (minderjarige)"@nl;
+    skos:notation "13";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "13".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/14> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Defensie"@nl;
+    skos:notation "14";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "14".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/15> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Politie"@nl;
+    skos:notation "15";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "15".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/16> a skos:Concept;
     skos:prefLabel "Dienstplicht"@nl;
+    skos:notation "16";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "16".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/17> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Ambtenaar"@nl;
+    skos:notation "17";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "17".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/18> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Coöperatie"@nl;
+    skos:notation "18";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "18".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/19> a skos:Concept;
     skos:prefLabel "Landurige verdwijning"@nl;
+    skos:notation "19";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "19".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/20> a skos:Concept;
     skos:prefLabel "Beroepsopdracht"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/21> a skos:Concept;
     skos:prefLabel "Studieredenen"@nl;
+    skos:notation "21";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "21".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/v1/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT026 Reden Afwezigheid'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT026> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT026"@nl;
     skos:definition "Codelijst van Informatie Type 026 'Tijdelijke Afwezigheid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT026".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT026";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/10> a skos:Concept;
     skos:prefLabel "Tijdelijke afwezigheid"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/11> a skos:Concept;
     skos:prefLabel "Therapie en/of medische hulpverlening"@nl;
+    skos:notation "11";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "11".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/12> a skos:Concept;
     skos:prefLabel "Hechtenis"@nl;
+    skos:notation "12";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "12".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/13> a skos:Concept;
     skos:prefLabel "Geplaatst in instelling (minderjarige)"@nl;
+    skos:notation "13";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "13".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/14> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Defensie"@nl;
+    skos:notation "14";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "14".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/15> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Politie"@nl;
+    skos:notation "15";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "15".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/16> a skos:Concept;
     skos:prefLabel "Dienstplicht"@nl;
+    skos:notation "16";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "16".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/17> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Ambtenaar"@nl;
+    skos:notation "17";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "17".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/18> a skos:Concept;
     skos:prefLabel "Buitenlandse opdracht - Coöperatie"@nl;
+    skos:notation "18";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "18".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/19> a skos:Concept;
     skos:prefLabel "Landurige verdwijning"@nl;
+    skos:notation "19";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "19".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/20> a skos:Concept;
     skos:prefLabel "Beroepsopdracht"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/21> a skos:Concept;
     skos:prefLabel "Studieredenen"@nl;
+    skos:notation "21";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "21".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/concept/IT026/RedenAfwezigheid/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT026 Reden Afwezigheid'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT026/RedenAfwezigheid>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
-    skos:notation "MAGDA-Persoon".
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT026>.

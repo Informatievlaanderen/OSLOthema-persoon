@@ -1,0 +1,25 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111 Juridische statuut van de persoon"@nl;
+    skos:definition "Codelijst van de juridische statuten van de persoon in Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT111>;
+    skos:notation "JuridischStatuuttype".
+<https://data.vlaanderen.be/id/conceptscheme/IT111> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111"@nl;
+    skos:definition "Codelijst van Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT111";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT111/JuridischStatuuttype>, <https://data.vlaanderen.be/id/conceptscheme/IT111/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/conceptscheme/IT111/Rechtvaardigingtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT111 Rechtvaardigingtype"@nl;
+    skos:definition "Codelijst van de rechtvaardigingen van het juridisch statuut in Informatie Type 111 'Juridisch statuut van de persoon'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT111>;
+    skos:notation "Rechtvaardigingtype".
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT111>.

@@ -1,0 +1,120 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT213 Alternatievenaamtype (v1)"@nl;
+    skos:definition "Codelijst van de types alternatieve naam in Informatie Type 213 'Andere naam of pseudoniem' en Informatie Type 011 'Pseudoniem'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:notation "Alternatievenaamtype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT213 Alternatievenaamtype"@nl;
+    skos:definition "Codelijst van de types alternatieve naam in Informatie Type 213 'Andere naam of pseudoniem' en Informatie Type 011 'Pseudoniem'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT213>;
+    skos:notation "Alternatievenaamtype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/A> a skos:Concept;
+    skos:prefLabel "Echte alias"@nl;
+    skos:definition "Een echte alias van de persoon. De verklaarde naam of het pseudoniem uit IT011 krijgt ook deze code."@nl;
+    skos:notation "A";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/H> a skos:Concept;
+    skos:prefLabel "Homoniem"@nl;
+    skos:notation "H";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/M> a skos:Concept;
+    skos:prefLabel "Meisjesnaam voor een gehuwde vrouw"@nl;
+    skos:notation "M";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/V> a skos:Concept;
+    skos:prefLabel "Valse naam"@nl;
+    skos:notation "V";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/U> a skos:Concept;
+    skos:prefLabel "Wederrechtelijke identiteit"@nl;
+    skos:notation "U";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/F> a skos:Concept;
+    skos:prefLabel "Andere schrijfwijze"@nl;
+    skos:notation "F";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/B> a skos:Concept;
+    skos:prefLabel "Wijziging van de geboortedatum"@nl;
+    skos:notation "B";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/X> a skos:Concept;
+    skos:prefLabel "Andere"@nl;
+    skos:notation "X";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT213 Alternatievenaamtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT213> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT213"@nl;
+    skos:definition "Codelijst van Informatie Type 213 'Andere naam of pseudoniem'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT213";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/A> a skos:Concept;
+    skos:prefLabel "Echte alias"@nl;
+    skos:definition "Een echte alias van de persoon. De verklaarde naam of het pseudoniem uit IT011 krijgt ook deze code."@nl;
+    skos:notation "A";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/H> a skos:Concept;
+    skos:prefLabel "Homoniem"@nl;
+    skos:notation "H";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/M> a skos:Concept;
+    skos:prefLabel "Meisjesnaam voor een gehuwde vrouw"@nl;
+    skos:notation "M";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/V> a skos:Concept;
+    skos:prefLabel "Valse naam"@nl;
+    skos:notation "V";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/U> a skos:Concept;
+    skos:prefLabel "Wederrechtelijke identiteit"@nl;
+    skos:notation "U";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/F> a skos:Concept;
+    skos:prefLabel "Andere schrijfwijze"@nl;
+    skos:notation "F";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/B> a skos:Concept;
+    skos:prefLabel "Wijziging van de geboortedatum"@nl;
+    skos:notation "B";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/X> a skos:Concept;
+    skos:prefLabel "Andere"@nl;
+    skos:notation "X";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/concept/IT213/Alternatievenaamtype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT213 Alternatievenaamtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT213/Alternatievenaamtype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT213>.

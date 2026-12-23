@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT214/Beheerdertype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT214 Beheerdertype"@nl;
+    skos:definition "Codelijst van de Beheerdertypen die het adres invoeren of bijwerken in Informatie Type 214 'Aangegeven adres'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT214>;
+    skos:notation "Beheerdertype".
+<https://data.vlaanderen.be/id/conceptscheme/IT214> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT214"@nl;
+    skos:definition "Codelijst van Informatie Type 214 'Aangegeven adres'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT214";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT214/Beheerdertype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT214>.

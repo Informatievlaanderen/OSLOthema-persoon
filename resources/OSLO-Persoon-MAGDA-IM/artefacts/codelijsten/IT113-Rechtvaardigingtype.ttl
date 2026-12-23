@@ -1,0 +1,118 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113 Rechtvaardigingtype (v1)"@nl;
+    skos:definition "Codelijst van de rechtvaardigingen van de vertegenwoordiging in Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:notation "Rechtvaardigingtype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113 Rechtvaardigingtype"@nl;
+    skos:definition "Codelijst van de rechtvaardigingen van de vertegenwoordiging in Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT113>;
+    skos:notation "Rechtvaardigingtype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/1> a skos:Concept;
+    skos:prefLabel "Geboorte"@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/2> a skos:Concept;
+    skos:prefLabel "Familieraad"@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/3> a skos:Concept;
+    skos:prefLabel "Vonnis van de rechtbank"@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/4> a skos:Concept;
+    skos:prefLabel "Notariële akte"@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/5> a skos:Concept;
+    skos:prefLabel "Beslissing van de vrederechter"@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/6> a skos:Concept;
+    skos:prefLabel "Overlijden"@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/7> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg"@nl;
+    skos:notation "7";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/8> a skos:Concept;
+    skos:prefLabel "Familierechtbank"@nl;
+    skos:notation "8";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT113 Rechtvaardigingtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT113> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113"@nl;
+    skos:definition "Codelijst van Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT113";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/1> a skos:Concept;
+    skos:prefLabel "Geboorte"@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/2> a skos:Concept;
+    skos:prefLabel "Familieraad"@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/3> a skos:Concept;
+    skos:prefLabel "Vonnis van de rechtbank"@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/4> a skos:Concept;
+    skos:prefLabel "Notariële akte"@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/5> a skos:Concept;
+    skos:prefLabel "Beslissing van de vrederechter"@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/6> a skos:Concept;
+    skos:prefLabel "Overlijden"@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/7> a skos:Concept;
+    skos:prefLabel "Rechtbank van eerste aanleg"@nl;
+    skos:notation "7";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/8> a skos:Concept;
+    skos:prefLabel "Familierechtbank"@nl;
+    skos:notation "8";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/concept/IT113/Rechtvaardigingtype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT113 Rechtvaardigingtype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/Rechtvaardigingtype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113>.
