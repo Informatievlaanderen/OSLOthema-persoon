@@ -1,0 +1,30 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Status> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort"@nl;
+    skos:definition "Codelijst van de statussen van het paspoort in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "Status".
+<https://data.vlaanderen.be/id/conceptscheme/IT199> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199"@nl;
+    skos:definition "Codelijst van Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT199";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>, <https://data.vlaanderen.be/id/conceptscheme/IT199/CodeTot2002>, <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/conceptscheme/IT199/CodeTot2002> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Code paspoort (tot 1 april 2002)"@nl;
+    skos:definition "Codelijst van de codes die aangeven of het gaat om een afgifte, een vervanging of een aanvulling volgens de structuur van vóór 1 april 2002 in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "CodeTot2002".
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Paspoorttype"@nl;
+    skos:definition "Codelijst van de paspoorttypes op basis van de initialen van het paspoortnummer in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "Paspoorttype".
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199>.

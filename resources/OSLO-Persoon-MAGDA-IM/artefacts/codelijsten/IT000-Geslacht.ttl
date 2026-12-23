@@ -1,73 +1,74 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT000 Geslacht types (v1)"@nl;
     skos:definition "Codelijst van geslacht in Informatie Type 000 'Identificatienummer'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
     skos:notation "Geslacht-v1".
 <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT000 Geslacht types"@nl;
     skos:definition "Codelijst van geslacht in Informatie Type 000 'Identificatienummer'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000>;
-    skos:notation "Geslacht".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT000>;
+    skos:notation "Geslacht";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/v1/0> a skos:Concept;
     skos:prefLabel "Onbekend"@nl;
     skos:definition "Het geslacht is onbekend."@nl;
+    skos:notation "0";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:notation "0".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/v1/1> a skos:Concept;
     skos:prefLabel "Mannelijk"@nl;
     skos:definition "De persoon is van het mannelijk geslacht."@nl;
+    skos:notation "1";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:notation "1".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/v1/2> a skos:Concept;
     skos:prefLabel "Vrouwelijk"@nl;
     skos:definition "De persoon is van het vrouwelijk geslacht."@nl;
+    skos:notation "2";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:notation "2".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/v1/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT000 Geslacht'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT000> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT000"@nl;
     skos:definition "Codelijst van Informatie Type 000 'Identificatienummer'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT000".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT000";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/0> a skos:Concept;
     skos:prefLabel "Onbekend"@nl;
     skos:definition "Het geslacht is onbekend."@nl;
+    skos:notation "0";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:notation "0".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/1> a skos:Concept;
     skos:prefLabel "Mannelijk"@nl;
     skos:definition "De persoon is van het mannelijk geslacht."@nl;
+    skos:notation "1";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:notation "1".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/2> a skos:Concept;
     skos:prefLabel "Vrouwelijk"@nl;
     skos:definition "De persoon is van het vrouwelijk geslacht."@nl;
+    skos:notation "2";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:notation "2".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>.
 <https://data.vlaanderen.be/id/concept/IT000/Geslacht/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT000 Geslacht'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT000/Geslacht>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
-    skos:notation "MAGDA-Persoon".
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT000>.

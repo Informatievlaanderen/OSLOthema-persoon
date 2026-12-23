@@ -1,0 +1,144 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153 Wijze van lijkbezorging (v1)"@nl;
+    skos:definition "Codelijst van de wijzen van lijkbezorging in Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:notation "Lijkbezorgingtype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153 Wijze van lijkbezorging"@nl;
+    skos:definition "Codelijst van de wijzen van lijkbezorging in Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT153>;
+    skos:notation "Lijkbezorgingtype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/00> a skos:Concept;
+    skos:prefLabel "Geen keuze"@nl;
+    skos:definition "De persoon heeft geen keuze gemaakt voor de wijze van lijkbezorging."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/01> a skos:Concept;
+    skos:prefLabel "Begraving van het stoffelijk overschot"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/03> a skos:Concept;
+    skos:prefLabel "Crematie - begraving van de as binnen de begraafplaats"@nl;
+    skos:definition "Crematie gevolgd door begraving van de as binnen de omheining van de begraafplaats."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/04> a skos:Concept;
+    skos:prefLabel "Crematie - bijzetting in het columbarium"@nl;
+    skos:definition "Crematie gevolgd door bijzetting van de as in het columbarium van de begraafplaats."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/05> a skos:Concept;
+    skos:prefLabel "Crematie - verstrooiing op de strooiweide"@nl;
+    skos:definition "Crematie gevolgd door verstrooiing van de as in de strooiweide van de begraafplaats."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/06> a skos:Concept;
+    skos:prefLabel "Crematie - verstrooiing in de Belgische territoriale zee"@nl;
+    skos:definition "Crematie gevolgd door verstrooiing van de as in de Belgische territoriale zee."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/07> a skos:Concept;
+    skos:prefLabel "Crematie - uitstrooiing op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door uitstrooiing van de as op een andere plaats dan de begraafplaats of in de Belgische territoriale zee."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/08> a skos:Concept;
+    skos:prefLabel "Crematie - begraving van de as op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door begraving van de as op een andere plaats dan de begraafplaats."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/09> a skos:Concept;
+    skos:prefLabel "Crematie - bewaring van de as op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door bewaring van de as op een andere plaats dan de begraafplaats."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT153 Wijze van lijkbezorging'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT153> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153"@nl;
+    skos:definition "Codelijst van Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT153";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/00> a skos:Concept;
+    skos:prefLabel "Geen keuze"@nl;
+    skos:definition "De persoon heeft geen keuze gemaakt voor de wijze van lijkbezorging."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/01> a skos:Concept;
+    skos:prefLabel "Begraving van het stoffelijk overschot"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/03> a skos:Concept;
+    skos:prefLabel "Crematie - begraving van de as binnen de begraafplaats"@nl;
+    skos:definition "Crematie gevolgd door begraving van de as binnen de omheining van de begraafplaats."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/04> a skos:Concept;
+    skos:prefLabel "Crematie - bijzetting in het columbarium"@nl;
+    skos:definition "Crematie gevolgd door bijzetting van de as in het columbarium van de begraafplaats."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/05> a skos:Concept;
+    skos:prefLabel "Crematie - verstrooiing op de strooiweide"@nl;
+    skos:definition "Crematie gevolgd door verstrooiing van de as in de strooiweide van de begraafplaats."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/06> a skos:Concept;
+    skos:prefLabel "Crematie - verstrooiing in de Belgische territoriale zee"@nl;
+    skos:definition "Crematie gevolgd door verstrooiing van de as in de Belgische territoriale zee."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/07> a skos:Concept;
+    skos:prefLabel "Crematie - uitstrooiing op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door uitstrooiing van de as op een andere plaats dan de begraafplaats of in de Belgische territoriale zee."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/08> a skos:Concept;
+    skos:prefLabel "Crematie - begraving van de as op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door begraving van de as op een andere plaats dan de begraafplaats."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/09> a skos:Concept;
+    skos:prefLabel "Crematie - bewaring van de as op een andere plaats"@nl;
+    skos:definition "Crematie gevolgd door bewaring van de as op een andere plaats dan de begraafplaats."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/concept/IT153/Lijkbezorgingtype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT153 Wijze van lijkbezorging'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Lijkbezorgingtype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153>.

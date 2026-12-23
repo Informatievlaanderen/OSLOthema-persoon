@@ -1,0 +1,146 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153 Uitvaartplechtigheidritueeltype uitvaartplechtigheid (v1)"@nl;
+    skos:definition "Codelijst van de rituelen van de levensbeschouwing voor de uitvaartplechtigheid in Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:notation "Uitvaartplechtigheidritueeltype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153 Uitvaartplechtigheidritueeltype uitvaartplechtigheid"@nl;
+    skos:definition "Codelijst van de rituelen van de levensbeschouwing voor de uitvaartplechtigheid in Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT153>;
+    skos:notation "Uitvaartplechtigheidritueeltype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/00> a skos:Concept;
+    skos:prefLabel "Geen keuze"@nl;
+    skos:definition "De persoon heeft geen keuze gemaakt voor het Uitvaartplechtigheidritueeltype van de uitvaartplechtigheid."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/01> a skos:Concept;
+    skos:prefLabel "Katholieke godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de katholieke godsdienst."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/02> a skos:Concept;
+    skos:prefLabel "Protestantse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de protestantse godsdienst."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/03> a skos:Concept;
+    skos:prefLabel "Anglicaanse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de anglicaanse godsdienst."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/04> a skos:Concept;
+    skos:prefLabel "Orthodoxe godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de orthodoxe godsdienst."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/05> a skos:Concept;
+    skos:prefLabel "Joodse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de joodse godsdienst."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/06> a skos:Concept;
+    skos:prefLabel "Islamitische godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de islamitische godsdienst."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/07> a skos:Concept;
+    skos:prefLabel "Vrijzinnige levensovertuiging"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de vrijzinnige levensovertuiging."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/08> a skos:Concept;
+    skos:prefLabel "Neutraal filosofische overtuiging"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de neutraal filosofische overtuiging."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT153 Uitvaartplechtigheidritueeltype uitvaartplechtigheid'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT153> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT153"@nl;
+    skos:definition "Codelijst van Informatie Type 153 'Wijze van lijkbezorging en rituelen'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT153";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/00> a skos:Concept;
+    skos:prefLabel "Geen keuze"@nl;
+    skos:definition "De persoon heeft geen keuze gemaakt voor het Uitvaartplechtigheidritueeltype van de uitvaartplechtigheid."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/01> a skos:Concept;
+    skos:prefLabel "Katholieke godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de katholieke godsdienst."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/02> a skos:Concept;
+    skos:prefLabel "Protestantse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de protestantse godsdienst."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/03> a skos:Concept;
+    skos:prefLabel "Anglicaanse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de anglicaanse godsdienst."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/04> a skos:Concept;
+    skos:prefLabel "Orthodoxe godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de orthodoxe godsdienst."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/05> a skos:Concept;
+    skos:prefLabel "Joodse godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de joodse godsdienst."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/06> a skos:Concept;
+    skos:prefLabel "Islamitische godsdienst"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de islamitische godsdienst."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/07> a skos:Concept;
+    skos:prefLabel "Vrijzinnige levensovertuiging"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de vrijzinnige levensovertuiging."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/08> a skos:Concept;
+    skos:prefLabel "Neutraal filosofische overtuiging"@nl;
+    skos:definition "Een uitvaartplechtigheid volgens de neutraal filosofische overtuiging."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/concept/IT153/Uitvaartplechtigheidritueeltype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT153 Uitvaartplechtigheidritueeltype uitvaartplechtigheid'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT153/Uitvaartplechtigheidritueeltype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT153>.

@@ -1,167 +1,168 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT120 Burgerlijke Staat types"@nl;
     skos:definition "Codelijst van de burgerlijke staat types in Informatie Type 120 'Burgerlijke Staat'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
     skos:notation "BurgerlijkeStaattype-v1".
 <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT120 Burgerlijke Staat types"@nl;
     skos:definition "Codelijst van de burgerlijke staat types in Informatie Type 120 'Burgerlijke Staat'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120>;
-    skos:notation "BurgerlijkeStaattype".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120>;
+    skos:notation "BurgerlijkeStaattype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/10> a skos:Concept;
     skos:prefLabel "Ongehuwd"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/20> a skos:Concept;
     skos:prefLabel "Gehuwd"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/25> a skos:Concept;
     skos:prefLabel "Nietigverklaring van het huwelijk"@nl;
+    skos:notation "25";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "25".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/26> a skos:Concept;
     skos:prefLabel "Putatief huwelijk"@nl;
+    skos:notation "26";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "26".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/30> a skos:Concept;
     skos:prefLabel "Weduwnaar (weduwe)"@nl;
+    skos:notation "30";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "30".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/40> a skos:Concept;
     skos:prefLabel "Gescheiden"@nl;
+    skos:notation "40";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "40".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/41> a skos:Concept;
     skos:prefLabel "Echtscheiding uitgesproken met toepassing van de wet van 30 juni 1994"@nl;
+    skos:notation "41";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "41".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/50> a skos:Concept;
     skos:prefLabel "Scheiding van tafel en bed en van goederen"@nl;
+    skos:notation "50";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "50".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/51> a skos:Concept;
     skos:prefLabel "scheiding van tafel en bed en van goederen uitgesproken met toepassing van de wet van 30 juni 1994"@nl;
+    skos:notation "51";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "51".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/60> a skos:Concept;
     skos:prefLabel "Ontbinding van het huwelijk op een bijzondere wijze"@nl;
+    skos:notation "60";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "60".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/80> a skos:Concept;
     skos:prefLabel "Partnerschap"@nl;
+    skos:notation "80";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "80".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/81> a skos:Concept;
     skos:prefLabel "Beëindiging  partnerschap"@nl;
+    skos:notation "81";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "81".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/90> a skos:Concept;
     skos:prefLabel "Onbepaald"@nl;
+    skos:notation "90";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "90".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/v1/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT120> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT120"@nl;
     skos:definition "Codelijst van Informatie Type 120 'Burgerlijke staat'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT120".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT120";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/10> a skos:Concept;
     skos:prefLabel "Ongehuwd"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/20> a skos:Concept;
     skos:prefLabel "Gehuwd"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/25> a skos:Concept;
     skos:prefLabel "Nietigverklaring van het huwelijk"@nl;
+    skos:notation "25";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "25".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/26> a skos:Concept;
     skos:prefLabel "Putatief huwelijk"@nl;
+    skos:notation "26";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "26".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/30> a skos:Concept;
     skos:prefLabel "Weduwnaar (weduwe)"@nl;
+    skos:notation "30";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "30".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/40> a skos:Concept;
     skos:prefLabel "Gescheiden"@nl;
+    skos:notation "40";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "40".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/41> a skos:Concept;
     skos:prefLabel "Echtscheiding uitgesproken met toepassing van de wet van 30 juni 1994"@nl;
+    skos:notation "41";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "41".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/50> a skos:Concept;
     skos:prefLabel "Scheiding van tafel en bed en van goederen"@nl;
+    skos:notation "50";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "50".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/51> a skos:Concept;
     skos:prefLabel "scheiding van tafel en bed en van goederen uitgesproken met toepassing van de wet van 30 juni 1994"@nl;
+    skos:notation "51";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "51".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/60> a skos:Concept;
     skos:prefLabel "Ontbinding van het huwelijk op een bijzondere wijze"@nl;
+    skos:notation "60";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "60".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/80> a skos:Concept;
     skos:prefLabel "Partnerschap"@nl;
+    skos:notation "80";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "80".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/81> a skos:Concept;
     skos:prefLabel "Beëindiging  partnerschap"@nl;
+    skos:notation "81";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "81".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/90> a skos:Concept;
     skos:prefLabel "Onbepaald"@nl;
+    skos:notation "90";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "90".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/BurgerlijkeStaattype>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
-    skos:notation "MAGDA-Persoon".
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120>.

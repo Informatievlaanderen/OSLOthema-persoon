@@ -1,0 +1,184 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT101 BronGeboortedatumType (v1)"@nl;
+    skos:definition "Codelijst van de BronGeboortedatumTypeken ter staving van de geboortedatum in Informatie Type 101 'Geboortedatum'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:notation "BronGeboortedatumType-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT101 BronGeboortedatumType"@nl;
+    skos:definition "Codelijst van de BronGeboortedatumTypeken ter staving van de geboortedatum in Informatie Type 101 'Geboortedatum'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT101>;
+    skos:notation "BronGeboortedatumType";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/00> a skos:Concept;
+    skos:prefLabel "Geboorteakte"@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/01> a skos:Concept;
+    skos:prefLabel "Paspoort"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/02> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin voor vreemdelingen"@nl;
+    skos:definition "Inlichtingenbulletin voor vreemdelingen van de Dienst Vreemdelingenzaken."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/03> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin voor asielzoekers"@nl;
+    skos:definition "Inlichtingenbulletin voor asielzoekers van de Dienst Vreemdelingenzaken."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/04> a skos:Concept;
+    skos:prefLabel "Uittreksel burgerlijke stand land van herkomst"@nl;
+    skos:definition "Uittreksel uit de registers van de burgerlijke stand, afgeleverd door de plaatselijke overheid van het land van herkomst."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/05> a skos:Concept;
+    skos:prefLabel "Uittreksel uit de geboorteakte (Consulaat)"@nl;
+    skos:definition "Uittreksel uit de geboorteakte, afgeleverd door het consulaat."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/06> a skos:Concept;
+    skos:prefLabel "Uittreksel uit de huwelijksakte (Consulaat)"@nl;
+    skos:definition "Uittreksel uit de huwelijksakte, afgeleverd door het consulaat."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/07> a skos:Concept;
+    skos:prefLabel "Identiteitskaart land van herkomst"@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/08> a skos:Concept;
+    skos:prefLabel "Getuigschrift CGVS"@nl;
+    skos:definition "Getuigschrift afgeleverd door het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/09> a skos:Concept;
+    skos:prefLabel "Huwelijksakte opgemaakt in België"@nl;
+    skos:definition "Huwelijksakte of uittreksel uit de huwelijksakte opgemaakt in België."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/10> a skos:Concept;
+    skos:prefLabel "Trouwboekje"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/11> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin Buitenlandse Zaken"@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/99> a skos:Concept;
+    skos:prefLabel "Zonder bewijsstuk"@nl;
+    skos:definition "De geboortedatum is niet gestaafd met een BronGeboortedatumType."@nl;
+    skos:notation "99";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT101 BronGeboortedatumType geboortedatum'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT101> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT101"@nl;
+    skos:definition "Codelijst van Informatie Type 101 'Geboortedatum'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT101";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/00> a skos:Concept;
+    skos:prefLabel "Geboorteakte"@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/01> a skos:Concept;
+    skos:prefLabel "Paspoort"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/02> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin voor vreemdelingen"@nl;
+    skos:definition "Inlichtingenbulletin voor vreemdelingen van de Dienst Vreemdelingenzaken."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/03> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin voor asielzoekers"@nl;
+    skos:definition "Inlichtingenbulletin voor asielzoekers van de Dienst Vreemdelingenzaken."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/04> a skos:Concept;
+    skos:prefLabel "Uittreksel burgerlijke stand land van herkomst"@nl;
+    skos:definition "Uittreksel uit de registers van de burgerlijke stand, afgeleverd door de plaatselijke overheid van het land van herkomst."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/05> a skos:Concept;
+    skos:prefLabel "Uittreksel uit de geboorteakte (Consulaat)"@nl;
+    skos:definition "Uittreksel uit de geboorteakte, afgeleverd door het consulaat."@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/06> a skos:Concept;
+    skos:prefLabel "Uittreksel uit de huwelijksakte (Consulaat)"@nl;
+    skos:definition "Uittreksel uit de huwelijksakte, afgeleverd door het consulaat."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/07> a skos:Concept;
+    skos:prefLabel "Identiteitskaart land van herkomst"@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/08> a skos:Concept;
+    skos:prefLabel "Getuigschrift CGVS"@nl;
+    skos:definition "Getuigschrift afgeleverd door het Commissariaat-generaal voor de Vluchtelingen en de Staatlozen."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/09> a skos:Concept;
+    skos:prefLabel "Huwelijksakte opgemaakt in België"@nl;
+    skos:definition "Huwelijksakte of uittreksel uit de huwelijksakte opgemaakt in België."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/10> a skos:Concept;
+    skos:prefLabel "Trouwboekje"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/11> a skos:Concept;
+    skos:prefLabel "Inlichtingenbulletin Buitenlandse Zaken"@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/99> a skos:Concept;
+    skos:prefLabel "Zonder bewijsstuk"@nl;
+    skos:definition "De geboortedatum is niet gestaafd met een BronGeboortedatumType."@nl;
+    skos:notation "99";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/concept/IT101/BronGeboortedatumType/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT101 BronGeboortedatumType geboortedatum'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT101/BronGeboortedatumType>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT101>.

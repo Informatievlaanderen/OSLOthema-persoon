@@ -1,15 +1,15 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype> a skos:ConceptScheme;
     skos:prefLabel "Afstammingstype"@nl;
-    skos:definition "Codelijst van de afstamming types in Informatie Type 114 'Afstamming dalende lijn'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114>;
+    skos:definition "Codelijst van de afstamming types in Informatie Type 114 'Afstamming Dalende Lijn'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT114>;
     skos:notation "Afstammingstype".
 <https://data.vlaanderen.be/id/conceptscheme/IT114> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT114"@nl;
-    skos:definition "Codelijst van Informatie Type 114 'Afstamming dalende lijn'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT110-IT114>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT110-IT114>;
-    skos:notation "IT114".
+    skos:definition "Codelijst van Informatie Type 114 'Afstamming Dalende Lijn'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT110-IT114>;
+    skos:notation "IT114";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.

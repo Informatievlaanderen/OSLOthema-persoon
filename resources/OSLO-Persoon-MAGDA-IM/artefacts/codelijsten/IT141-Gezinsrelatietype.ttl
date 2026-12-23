@@ -1,247 +1,248 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT141 Gezinsrelatietype (v1)"@nl;
     skos:definition "Codelijst van gezinsrelaties uit Informatie Type 141 'Gezinslid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
     skos:notation "Gezinsrelatietype-v1".
 <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT141 Gezinsrelatietype"@nl;
     skos:definition "Codelijst van gezinsrelaties uit Informatie Type 141 'Gezinslid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141>;
-    skos:notation "Gezinsrelatietype".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT141>;
+    skos:notation "Gezinsrelatietype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/01> a skos:Concept;
     skos:prefLabel "Alleenstaande"@nl;
+    skos:notation "01";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "01".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/02> a skos:Concept;
     skos:prefLabel "Echtgenoot/Echtgenote"@nl;
+    skos:notation "02";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "02".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/03> a skos:Concept;
     skos:prefLabel "Zoon/Dochter"@nl;
+    skos:notation "03";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "03".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/04> a skos:Concept;
     skos:prefLabel "Schoonzoon/Schoondochter"@nl;
+    skos:notation "04";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "04".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/05> a skos:Concept;
     skos:prefLabel "Kleinzoon/Kleinkind"@nl;
+    skos:notation "05";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "05".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/06> a skos:Concept;
     skos:prefLabel "Vader/Moeder"@nl;
+    skos:notation "06";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "06".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/07> a skos:Concept;
     skos:prefLabel "Schoonvader/Schoonmoeder"@nl;
+    skos:notation "07";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "07".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/08> a skos:Concept;
     skos:prefLabel "Grootvader/Grootmoeder"@nl;
+    skos:notation "08";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "08".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/09> a skos:Concept;
     skos:prefLabel "Broer/Zuster"@nl;
+    skos:notation "09";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "09".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/10> a skos:Concept;
     skos:prefLabel "Schoonbroer/Schoonzuster"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/11> a skos:Concept;
     skos:prefLabel "Verwant/Verwante"@nl;
+    skos:notation "11";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "11".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/12> a skos:Concept;
     skos:prefLabel "Niet verwant"@nl;
+    skos:notation "12";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "12".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/13> a skos:Concept;
     skos:prefLabel "Stiefzoon/Stiefdochter"@nl;
+    skos:notation "13";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "13".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/14> a skos:Concept;
     skos:prefLabel "Achterkleinzoon/Achterkleindochter"@nl;
+    skos:notation "14";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "14".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/15> a skos:Concept;
     skos:prefLabel "Oom/Tante"@nl;
+    skos:notation "15";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "15".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/16> a skos:Concept;
     skos:prefLabel "Neef/Nicht (3de graad)"@nl;
+    skos:notation "16";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "16".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/17> a skos:Concept;
     skos:prefLabel "Neef/Nicht (4de graad)"@nl;
+    skos:notation "17";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "17".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/20> a skos:Concept;
     skos:prefLabel "Gemeenschappen/Tehuizen"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/21> a skos:Concept;
     skos:prefLabel "Partner"@nl;
+    skos:notation "21";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "21".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/22> a skos:Concept;
     skos:prefLabel "Wettelijk samenwonende"@nl;
+    skos:notation "22";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "22".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/23> a skos:Concept;
     skos:prefLabel "Meemoederschap"@nl;
+    skos:notation "23";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "23".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/v1/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT141 Gezinsrelatietype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT141> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT141"@nl;
     skos:definition "Codelijst van Informatie Type 141 'Gezinslid'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT141".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT141";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/01> a skos:Concept;
     skos:prefLabel "Alleenstaande"@nl;
+    skos:notation "01";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "01".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/02> a skos:Concept;
     skos:prefLabel "Echtgenoot/Echtgenote"@nl;
+    skos:notation "02";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "02".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/03> a skos:Concept;
     skos:prefLabel "Zoon/Dochter"@nl;
+    skos:notation "03";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "03".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/04> a skos:Concept;
     skos:prefLabel "Schoonzoon/Schoondochter"@nl;
+    skos:notation "04";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "04".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/05> a skos:Concept;
     skos:prefLabel "Kleinzoon/Kleinkind"@nl;
+    skos:notation "05";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "05".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/06> a skos:Concept;
     skos:prefLabel "Vader/Moeder"@nl;
+    skos:notation "06";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "06".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/07> a skos:Concept;
     skos:prefLabel "Schoonvader/Schoonmoeder"@nl;
+    skos:notation "07";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "07".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/08> a skos:Concept;
     skos:prefLabel "Grootvader/Grootmoeder"@nl;
+    skos:notation "08";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "08".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/09> a skos:Concept;
     skos:prefLabel "Broer/Zuster"@nl;
+    skos:notation "09";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "09".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/10> a skos:Concept;
     skos:prefLabel "Schoonbroer/Schoonzuster"@nl;
+    skos:notation "10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/11> a skos:Concept;
     skos:prefLabel "Verwant/Verwante"@nl;
+    skos:notation "11";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "11".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/12> a skos:Concept;
     skos:prefLabel "Niet verwant"@nl;
+    skos:notation "12";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "12".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/13> a skos:Concept;
     skos:prefLabel "Stiefzoon/Stiefdochter"@nl;
+    skos:notation "13";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "13".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/14> a skos:Concept;
     skos:prefLabel "Achterkleinzoon/Achterkleindochter"@nl;
+    skos:notation "14";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "14".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/15> a skos:Concept;
     skos:prefLabel "Oom/Tante"@nl;
+    skos:notation "15";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "15".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/16> a skos:Concept;
     skos:prefLabel "Neef/Nicht (3de graad)"@nl;
+    skos:notation "16";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "16".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/17> a skos:Concept;
     skos:prefLabel "Neef/Nicht (4de graad)"@nl;
+    skos:notation "17";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "17".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/20> a skos:Concept;
     skos:prefLabel "Gemeenschappen/Tehuizen"@nl;
+    skos:notation "20";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "20".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/21> a skos:Concept;
     skos:prefLabel "Partner"@nl;
+    skos:notation "21";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "21".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/22> a skos:Concept;
     skos:prefLabel "Wettelijk samenwonende"@nl;
+    skos:notation "22";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "22".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/23> a skos:Concept;
     skos:prefLabel "Meemoederschap"@nl;
+    skos:notation "23";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "23".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/concept/IT141/Gezinsrelatietype/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT141 Gezinsrelatietype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT141/Gezinsrelatietype>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
-    skos:notation "MAGDA-Persoon".
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT141>.

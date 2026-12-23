@@ -1,0 +1,62 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120 Registertype (v1)"@nl;
+    skos:definition "Codelijst van de types register waarin de akte van de burgerlijke stand is ingeschreven in Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>;
+    skos:notation "Registertype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120 Registertype"@nl;
+    skos:definition "Codelijst van de types register waarin de akte van de burgerlijke stand is ingeschreven in Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT120>;
+    skos:notation "Registertype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/v1/AanvullendRegister> a skos:Concept;
+    skos:prefLabel "Aanvullend register"@nl;
+    skos:definition "De akte van de burgerlijke stand is ingeschreven in het aanvullend register. In het aktenummer wordt dit aangeduid met het cijfer 1 na het teken +."@nl;
+    skos:notation "AanvullendRegister";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/v1/NietAanvullendRegister> a skos:Concept;
+    skos:prefLabel "Niet aanvullend register"@nl;
+    skos:definition "De akte van de burgerlijke stand is ingeschreven in het gewone register. In het aktenummer blijft de aanduiding van het aanvullend register blanco."@nl;
+    skos:notation "NietAanvullendRegister";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT120 Registertype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT120> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT120"@nl;
+    skos:definition "Codelijst van Informatie Type 120 'Burgerlijke staat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT120";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/AanvullendRegister> a skos:Concept;
+    skos:prefLabel "Aanvullend register"@nl;
+    skos:definition "De akte van de burgerlijke stand is ingeschreven in het aanvullend register. In het aktenummer wordt dit aangeduid met het cijfer 1 na het teken +."@nl;
+    skos:notation "AanvullendRegister";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/NietAanvullendRegister> a skos:Concept;
+    skos:prefLabel "Niet aanvullend register"@nl;
+    skos:definition "De akte van de burgerlijke stand is ingeschreven in het gewone register. In het aktenummer blijft de aanduiding van het aanvullend register blanco."@nl;
+    skos:notation "NietAanvullendRegister";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>.
+<https://data.vlaanderen.be/id/concept/IT120/Registertype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT120 Registertype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT120/Registertype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT120>.

@@ -1,0 +1,3 @@
+﻿@id,@type,notation,prefLabel,definition,inScheme,topConceptOf,,,
+https://data.vlaanderen.be/id/conceptscheme/IT180,http://www.w3.org/2004/02/skos/core#ConceptScheme,IT180,Codelijst IT180,Codelijst van Informatie Type 180 'Bestaan van het identiteits- en handtekenings-certificaat'.,https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon,https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon,,,
+https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon,http://www.w3.org/2004/02/skos/core#ConceptScheme,MAGDA-Persoon,Codelijsten Implementatiemodel MAGDA Persoon,Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon.,,,,,

@@ -1,0 +1,182 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113 Statuut vertegenwoordiger (v1)"@nl;
+    skos:definition "Codelijst van de statuten van de persoon die vertegenwoordigt of bijstaat in Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:notation "StatuutVertegenwoordiger-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113 Statuut vertegenwoordiger"@nl;
+    skos:definition "Codelijst van de statuten van de persoon die vertegenwoordigt of bijstaat in Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT113>;
+    skos:notation "StatuutVertegenwoordiger";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/10> a skos:Concept;
+    skos:prefLabel "Adres van de ouder van de minderjarige"@nl;
+    skos:definition "Voor een niet-ontvoogde minderjarige, of vóór 1 september 2014 een persoon onder het statuut van verlengde minderjarigheid, het adres van de vader of de moeder als dat verschilt van het adres van de persoon zelf."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/21> a skos:Concept;
+    skos:prefLabel "Wettig beheerder"@nl;
+    skos:definition "De vertegenwoordiger is een wettig beheerder, een andere persoon dan de vader of de moeder. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/22> a skos:Concept;
+    skos:prefLabel "Voogd"@nl;
+    skos:definition "De vertegenwoordiger is de voogd."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/23> a skos:Concept;
+    skos:prefLabel "Persoon die het ouderlijk gezag heeft"@nl;
+    skos:definition "De vertegenwoordiger is de persoon die het ouderlijk gezag heeft."@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/24> a skos:Concept;
+    skos:prefLabel "Voorlopige bewindvoerder"@nl;
+    skos:definition "De vertegenwoordiger is een voorlopige bewindvoerder. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/25> a skos:Concept;
+    skos:prefLabel "Gerechtelijke raadsman"@nl;
+    skos:definition "De persoon wordt bijgestaan door een gerechtelijke raadsman. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/26> a skos:Concept;
+    skos:prefLabel "Curator"@nl;
+    skos:definition "De vertegenwoordiger is een curator. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/27> a skos:Concept;
+    skos:prefLabel "Toeziende voogd"@nl;
+    skos:definition "De vertegenwoordiger is de toeziende voogd."@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/28> a skos:Concept;
+    skos:prefLabel "Pleegvoogd"@nl;
+    skos:definition "De vertegenwoordiger is de pleegvoogd."@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/30> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de goederen"@nl;
+    skos:definition "De vertegenwoordiger is bewindvoerder over de goederen van de beschermde persoon."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/31> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de persoon"@nl;
+    skos:definition "De vertegenwoordiger is bewindvoerder over de persoon van de beschermde persoon."@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/32> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de goederen en de persoon"@nl;
+    skos:definition "De vrederechter stelde dezelfde persoon aan als bewindvoerder over de goederen en over de persoon."@nl;
+    skos:notation "32";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT113 Statuut vertegenwoordiger'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT113> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT113"@nl;
+    skos:definition "Codelijst van Informatie Type 113 'Bewindvoerder / Voogd'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT113";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/10> a skos:Concept;
+    skos:prefLabel "Adres van de ouder van de minderjarige"@nl;
+    skos:definition "Voor een niet-ontvoogde minderjarige, of vóór 1 september 2014 een persoon onder het statuut van verlengde minderjarigheid, het adres van de vader of de moeder als dat verschilt van het adres van de persoon zelf."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/21> a skos:Concept;
+    skos:prefLabel "Wettig beheerder"@nl;
+    skos:definition "De vertegenwoordiger is een wettig beheerder, een andere persoon dan de vader of de moeder. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/22> a skos:Concept;
+    skos:prefLabel "Voogd"@nl;
+    skos:definition "De vertegenwoordiger is de voogd."@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/23> a skos:Concept;
+    skos:prefLabel "Persoon die het ouderlijk gezag heeft"@nl;
+    skos:definition "De vertegenwoordiger is de persoon die het ouderlijk gezag heeft."@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/24> a skos:Concept;
+    skos:prefLabel "Voorlopige bewindvoerder"@nl;
+    skos:definition "De vertegenwoordiger is een voorlopige bewindvoerder. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/25> a skos:Concept;
+    skos:prefLabel "Gerechtelijke raadsman"@nl;
+    skos:definition "De persoon wordt bijgestaan door een gerechtelijke raadsman. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/26> a skos:Concept;
+    skos:prefLabel "Curator"@nl;
+    skos:definition "De vertegenwoordiger is een curator. Deze code was van toepassing vóór 1 september 2014."@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/27> a skos:Concept;
+    skos:prefLabel "Toeziende voogd"@nl;
+    skos:definition "De vertegenwoordiger is de toeziende voogd."@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/28> a skos:Concept;
+    skos:prefLabel "Pleegvoogd"@nl;
+    skos:definition "De vertegenwoordiger is de pleegvoogd."@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/30> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de goederen"@nl;
+    skos:definition "De vertegenwoordiger is bewindvoerder over de goederen van de beschermde persoon."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/31> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de persoon"@nl;
+    skos:definition "De vertegenwoordiger is bewindvoerder over de persoon van de beschermde persoon."@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/32> a skos:Concept;
+    skos:prefLabel "Bewindvoerder over de goederen en de persoon"@nl;
+    skos:definition "De vrederechter stelde dezelfde persoon aan als bewindvoerder over de goederen en over de persoon."@nl;
+    skos:notation "32";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/concept/IT113/StatuutVertegenwoordiger/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT113 Statuut vertegenwoordiger'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT113/StatuutVertegenwoordiger>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT113>.

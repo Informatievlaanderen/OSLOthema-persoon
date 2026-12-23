@@ -1,0 +1,134 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT013 Reden naamswijziging (v1)"@nl;
+    skos:definition "Codelijst van de redenen van een wijziging of verbetering van de naam in Informatie Type 013 'Wijziging van de naam, de voornamen en van de adellijke titel'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:notation "Naamsveranderingtype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT013 Reden naamswijziging"@nl;
+    skos:definition "Codelijst van de redenen van een wijziging of verbetering van de naam in Informatie Type 013 'Wijziging van de naam, de voornamen en van de adellijke titel'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT013>;
+    skos:notation "Naamsveranderingtype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/01> a skos:Concept;
+    skos:prefLabel "Koninklijk besluit"@nl;
+    skos:definition "De wijziging gebeurde op basis van een koninklijk besluit."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/02> a skos:Concept;
+    skos:prefLabel "Arrest of vonnis"@nl;
+    skos:definition "De wijziging gebeurde op basis van een arrest of vonnis."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/03> a skos:Concept;
+    skos:prefLabel "Ministerieel besluit"@nl;
+    skos:definition "De voornaamsverandering gebeurde op basis van een ministerieel besluit vóór de inwerkingtreding van de Databank Akten Burgerlijke Stand (DABS)."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/04> a skos:Concept;
+    skos:prefLabel "Artikel 12 van de wet van 8 mei 2014"@nl;
+    skos:definition "De ouders of adoptanten kozen een andere naam voor hun gemeenschappelijke minderjarige kinderen op basis van artikel 12 van de wet van 8 mei 2014."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/08> a skos:Concept;
+    skos:prefLabel "Overlegging van officieel stuk"@nl;
+    skos:definition "De wijziging gebeurde op basis van een officieel stuk, zoals een erkenning, adoptie of materiële misslag, of op basis van het nationaal identiteitsdocument van een vreemdeling."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/15> a skos:Concept;
+    skos:prefLabel "Adellijke titel"@nl;
+    skos:definition "De wijziging heeft betrekking op de adellijke titel."@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/20> a skos:Concept;
+    skos:prefLabel "Artikel 11 van de wet van 25 juni 2017"@nl;
+    skos:definition "De wijziging gebeurde op basis van artikel 11 van de wet van 25 juni 2017."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/25> a skos:Concept;
+    skos:prefLabel "Voornaamswijziging voor de ambtenaar van de burgerlijke stand"@nl;
+    skos:definition "De voornaam is gewijzigd voor de ambtenaar van de burgerlijke stand."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT013 Reden naamswijziging'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT013> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT013"@nl;
+    skos:definition "Codelijst van Informatie Type 013 'Wijziging van de naam, de voornamen en van de adellijke titel'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT013";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/01> a skos:Concept;
+    skos:prefLabel "Koninklijk besluit"@nl;
+    skos:definition "De wijziging gebeurde op basis van een koninklijk besluit."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/02> a skos:Concept;
+    skos:prefLabel "Arrest of vonnis"@nl;
+    skos:definition "De wijziging gebeurde op basis van een arrest of vonnis."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/03> a skos:Concept;
+    skos:prefLabel "Ministerieel besluit"@nl;
+    skos:definition "De voornaamsverandering gebeurde op basis van een ministerieel besluit vóór de inwerkingtreding van de Databank Akten Burgerlijke Stand (DABS)."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/04> a skos:Concept;
+    skos:prefLabel "Artikel 12 van de wet van 8 mei 2014"@nl;
+    skos:definition "De ouders of adoptanten kozen een andere naam voor hun gemeenschappelijke minderjarige kinderen op basis van artikel 12 van de wet van 8 mei 2014."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/08> a skos:Concept;
+    skos:prefLabel "Overlegging van officieel stuk"@nl;
+    skos:definition "De wijziging gebeurde op basis van een officieel stuk, zoals een erkenning, adoptie of materiële misslag, of op basis van het nationaal identiteitsdocument van een vreemdeling."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/15> a skos:Concept;
+    skos:prefLabel "Adellijke titel"@nl;
+    skos:definition "De wijziging heeft betrekking op de adellijke titel."@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/20> a skos:Concept;
+    skos:prefLabel "Artikel 11 van de wet van 25 juni 2017"@nl;
+    skos:definition "De wijziging gebeurde op basis van artikel 11 van de wet van 25 juni 2017."@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/25> a skos:Concept;
+    skos:prefLabel "Voornaamswijziging voor de ambtenaar van de burgerlijke stand"@nl;
+    skos:definition "De voornaam is gewijzigd voor de ambtenaar van de burgerlijke stand."@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/concept/IT013/Naamsveranderingtype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT013 Reden naamswijziging'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT013/Naamsveranderingtype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT013>.

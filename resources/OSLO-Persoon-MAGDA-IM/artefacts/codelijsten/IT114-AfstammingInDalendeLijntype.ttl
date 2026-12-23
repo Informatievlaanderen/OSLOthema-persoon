@@ -1,0 +1,373 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT114 Afstammingstype (v1)"@nl;
+    skos:definition "Codelijst van de afstamming dalende lijn types in Informatie Type 114 'Afstamming dalende lijn'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:notation "Afstammingstype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT114 Afstammingstype"@nl;
+    skos:definition "Codelijst van de afstamming dalende lijn types in Informatie Type 114 'Afstamming dalende lijn'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT114>;
+    skos:notation "Afstammingstype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/00> a skos:Concept;
+    skos:prefLabel "Wettig kind (dalende lijn)"@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/01> a skos:Concept;
+    skos:prefLabel "Gewettigd kind (dalende lijn)"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/02> a skos:Concept;
+    skos:prefLabel "Niet erkend natuurlijk kind (dalende lijn)"@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/03> a skos:Concept;
+    skos:prefLabel "Erkend natuurlijk kind (dalende lijn)"@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/04> a skos:Concept;
+    skos:prefLabel "Geadopteerd kind (dalende lijn)"@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/05> a skos:Concept;
+    skos:prefLabel "Gewettigd kind ingevolgde adoptie (dalende lijn)"@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/06> a skos:Concept;
+    skos:prefLabel "Vondeling (dalende lijn)"@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/07> a skos:Concept;
+    skos:prefLabel "Natuurlijk kind ingevolge ontkenning (dalende lijn)"@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/08> a skos:Concept;
+    skos:prefLabel "Onbekende afstamming (dalende lijn)"@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/09> a skos:Concept;
+    skos:prefLabel "Onbepaalde afstamming (dalende lijn)"@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/10> a skos:Concept;
+    skos:prefLabel "Kind geboren uit het huwelijk (dalende lijn)"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/11> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met erkenning door de vader bij de geboorte (dalende lijn)"@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/12> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met vermelding in de akte van geboorte  (dalende lijn)"@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/13> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/14> a skos:Concept;
+    skos:prefLabel "Adoptie (dalende lijn)"@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/15> a skos:Concept;
+    skos:prefLabel "Volle adoptie (dalende lijn)"@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/16> a skos:Concept;
+    skos:prefLabel "Vondeling (dalende lijn)"@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/17> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde ingevolge de nietigverklaring van de afstamming van vaderszijde (dalende lijn)"@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/18> a skos:Concept;
+    skos:prefLabel "Onbekende afstamming (dalende lijn)"@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/19> a skos:Concept;
+    skos:prefLabel "Onbepaalde afstamming (dalende lijn)"@nl;
+    skos:notation "19";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/20> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/21> a skos:Concept;
+    skos:prefLabel "Afstamming van moeders- en/of vaderszijde door vonnis (dalende lijn)"@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/22> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door nietigverklaring van de afstamming van moederszijde (dalende lijn)"@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/23> a skos:Concept;
+    skos:prefLabel "Nietigverklaring van de afstamming van moeders- en/of vaderszijde (dalende lijn)"@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/24> a skos:Concept;
+    skos:prefLabel "Herroeping adoptie (dalende lijn)"@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/25> a skos:Concept;
+    skos:prefLabel "Kind geboren uit het huwelijk van twee vrouwen (dalende lijn)"@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/26> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met erkenning van de meemoeder bij de geboorte (dalende lijn)"@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/27> a skos:Concept;
+    skos:prefLabel "Afstamming van meemoederszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/28> a skos:Concept;
+    skos:prefLabel "Afstamming van meemoederszijde en/of moederszijde door vonnis (dalende lijn)"@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/29> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde door nietigverklaring van de afstamming van meemoederszijde (dalende lijn)"@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/30> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door nietigverklaring van de afstamming van meemoederszijde (dalende lijn)"@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/31> a skos:Concept;
+    skos:prefLabel "Herziening adoptie (dalende lijn)"@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/40> a skos:Concept;
+    skos:prefLabel "Afstamming op verklaring (Oekraïne, dalende lijn)"@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/41> a skos:Concept;
+    skos:prefLabel "Afstamming op verklaring (Oekraïne, dalende lijn)"@nl;
+    skos:notation "41";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT114 Afstammingstype dalende lijn'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT114> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT114"@nl;
+    skos:definition "Codelijst van Informatie Type 114 'Afstamming dalende lijn'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT110-IT114>;
+    skos:notation "IT114";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/00> a skos:Concept;
+    skos:prefLabel "Wettig kind (dalende lijn)"@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/01> a skos:Concept;
+    skos:prefLabel "Gewettigd kind (dalende lijn)"@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/02> a skos:Concept;
+    skos:prefLabel "Niet erkend natuurlijk kind (dalende lijn)"@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/03> a skos:Concept;
+    skos:prefLabel "Erkend natuurlijk kind (dalende lijn)"@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/04> a skos:Concept;
+    skos:prefLabel "Geadopteerd kind (dalende lijn)"@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/05> a skos:Concept;
+    skos:prefLabel "Gewettigd kind ingevolgde adoptie (dalende lijn)"@nl;
+    skos:notation "05";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/06> a skos:Concept;
+    skos:prefLabel "Vondeling (dalende lijn)"@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/07> a skos:Concept;
+    skos:prefLabel "Natuurlijk kind ingevolge ontkenning (dalende lijn)"@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/08> a skos:Concept;
+    skos:prefLabel "Onbekende afstamming (dalende lijn)"@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/09> a skos:Concept;
+    skos:prefLabel "Onbepaalde afstamming (dalende lijn)"@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/10> a skos:Concept;
+    skos:prefLabel "Kind geboren uit het huwelijk (dalende lijn)"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/11> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met erkenning door de vader bij de geboorte (dalende lijn)"@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/12> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met vermelding in de akte van geboorte  (dalende lijn)"@nl;
+    skos:notation "12";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/13> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "13";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/14> a skos:Concept;
+    skos:prefLabel "Adoptie (dalende lijn)"@nl;
+    skos:notation "14";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/15> a skos:Concept;
+    skos:prefLabel "Volle adoptie (dalende lijn)"@nl;
+    skos:notation "15";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/16> a skos:Concept;
+    skos:prefLabel "Vondeling (dalende lijn)"@nl;
+    skos:notation "16";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/17> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde ingevolge de nietigverklaring van de afstamming van vaderszijde (dalende lijn)"@nl;
+    skos:notation "17";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/18> a skos:Concept;
+    skos:prefLabel "Onbekende afstamming (dalende lijn)"@nl;
+    skos:notation "18";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/19> a skos:Concept;
+    skos:prefLabel "Onbepaalde afstamming (dalende lijn)"@nl;
+    skos:notation "19";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/20> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/21> a skos:Concept;
+    skos:prefLabel "Afstamming van moeders- en/of vaderszijde door vonnis (dalende lijn)"@nl;
+    skos:notation "21";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/22> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door nietigverklaring van de afstamming van moederszijde (dalende lijn)"@nl;
+    skos:notation "22";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/23> a skos:Concept;
+    skos:prefLabel "Nietigverklaring van de afstamming van moeders- en/of vaderszijde (dalende lijn)"@nl;
+    skos:notation "23";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/24> a skos:Concept;
+    skos:prefLabel "Herroeping adoptie (dalende lijn)"@nl;
+    skos:notation "24";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/25> a skos:Concept;
+    skos:prefLabel "Kind geboren uit het huwelijk van twee vrouwen (dalende lijn)"@nl;
+    skos:notation "25";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/26> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde met erkenning van de meemoeder bij de geboorte (dalende lijn)"@nl;
+    skos:notation "26";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/27> a skos:Concept;
+    skos:prefLabel "Afstamming van meemoederszijde door erkenning (dalende lijn)"@nl;
+    skos:notation "27";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/28> a skos:Concept;
+    skos:prefLabel "Afstamming van meemoederszijde en/of moederszijde door vonnis (dalende lijn)"@nl;
+    skos:notation "28";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/29> a skos:Concept;
+    skos:prefLabel "Afstamming van moederszijde door nietigverklaring van de afstamming van meemoederszijde (dalende lijn)"@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/30> a skos:Concept;
+    skos:prefLabel "Afstamming van vaderszijde door nietigverklaring van de afstamming van meemoederszijde (dalende lijn)"@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/31> a skos:Concept;
+    skos:prefLabel "Herziening adoptie (dalende lijn)"@nl;
+    skos:notation "31";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/40> a skos:Concept;
+    skos:prefLabel "Afstamming op verklaring (Oekraïne, dalende lijn)"@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/41> a skos:Concept;
+    skos:prefLabel "Afstamming op verklaring (Oekraïne, dalende lijn)"@nl;
+    skos:notation "41";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.
+<https://data.vlaanderen.be/id/concept/IT114/Afstammingstype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT114 Afstammingstype dalende lijn'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT114/Afstammingstype>.

@@ -1,0 +1,164 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort (v1)"@nl;
+    skos:definition "Codelijst van de statussen van het paspoort in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:notation "Status-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT199/Status> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort"@nl;
+    skos:definition "Codelijst van de statussen van het paspoort in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "Status";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/0> a skos:Concept;
+    skos:prefLabel "Aflevering"@nl;
+    skos:definition "Het paspoort is uitgereikt aan de burger."@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/1> a skos:Concept;
+    skos:prefLabel "Annulatie"@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/2> a skos:Concept;
+    skos:prefLabel "Vernietiging"@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/3> a skos:Concept;
+    skos:prefLabel "Verlies"@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/4> a skos:Concept;
+    skos:prefLabel "Diefstal"@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/5> a skos:Concept;
+    skos:prefLabel "Ongeldigverklaring"@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/6> a skos:Concept;
+    skos:prefLabel "Intrekking of inbewaringneming"@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/7> a skos:Concept;
+    skos:prefLabel "Administratieve fout"@nl;
+    skos:notation "7";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/8> a skos:Concept;
+    skos:prefLabel "Productiefout"@nl;
+    skos:notation "8";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Status paspoort'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/0> a skos:Concept;
+    skos:prefLabel "Afgifte"@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/5> a skos:Concept;
+    skos:prefLabel "Vervanging"@nl;
+    skos:definition "Vervanging naar aanleiding van een diefstal, verlies of beschadiging."@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/6> a skos:Concept;
+    skos:prefLabel "Aanvulling"@nl;
+    skos:definition "Aanvulling op een geldig paspoort. Het aanvullend paspoort is sinds 1 april 2002 afgeschaft."@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT199> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199"@nl;
+    skos:definition "Codelijst van Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT199";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/0> a skos:Concept;
+    skos:prefLabel "Aflevering"@nl;
+    skos:definition "Het paspoort is uitgereikt aan de burger."@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/1> a skos:Concept;
+    skos:prefLabel "Annulatie"@nl;
+    skos:notation "1";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/2> a skos:Concept;
+    skos:prefLabel "Vernietiging"@nl;
+    skos:notation "2";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/3> a skos:Concept;
+    skos:prefLabel "Verlies"@nl;
+    skos:notation "3";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/4> a skos:Concept;
+    skos:prefLabel "Diefstal"@nl;
+    skos:notation "4";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/5> a skos:Concept;
+    skos:prefLabel "Ongeldigverklaring"@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/6> a skos:Concept;
+    skos:prefLabel "Intrekking of inbewaringneming"@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/7> a skos:Concept;
+    skos:prefLabel "Administratieve fout"@nl;
+    skos:notation "7";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/8> a skos:Concept;
+    skos:prefLabel "Productiefout"@nl;
+    skos:notation "8";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/Status/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Status paspoort'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/0> a skos:Concept;
+    skos:prefLabel "Afgifte"@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/5> a skos:Concept;
+    skos:prefLabel "Vervanging"@nl;
+    skos:definition "Vervanging naar aanleiding van een diefstal, verlies of beschadiging."@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/6> a skos:Concept;
+    skos:prefLabel "Aanvulling"@nl;
+    skos:definition "Aanvulling op een geldig paspoort. Het aanvullend paspoort is sinds 1 april 2002 afgeschaft."@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199>.

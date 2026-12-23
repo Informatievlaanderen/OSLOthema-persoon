@@ -1,0 +1,38 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003 Administratietype types (v1)"@nl;
+    skos:definition "Codelijst van de types bepaling van de hoofdverblijfplaats in Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype>;
+    skos:notation "Administratietype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003 Administratietype types"@nl;
+    skos:definition "Codelijst van de types bepaling van de hoofdverblijfplaats in Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT003>;
+    skos:notation "Administratietype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Administratietype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT003 Administratietype types'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT003> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003"@nl;
+    skos:definition "Codelijst van Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT003";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype>.
+<https://data.vlaanderen.be/id/concept/IT003/Administratietype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT003 Administratietype types'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Administratietype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003>.

@@ -1,0 +1,828 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT195 Identiteitsbewijstype (v1)"@nl;
+    skos:definition "Codelijst van de types identiteitsbewijs in Informatie Type 195 'Identiteitsbewijs'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:notation "Identiteitsbewijstype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT195 Identiteitsbewijstype"@nl;
+    skos:definition "Codelijst van de types identiteitsbewijs in Informatie Type 195 'Identiteitsbewijs'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT195>;
+    skos:notation "Identiteitsbewijstype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0000> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs van Belg"@nl;
+    skos:notation "0000";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0010> a skos:Concept;
+    skos:prefLabel "Bewijs van inschrijving in het vreemdelingenregister (BIVR)"@nl;
+    skos:notation "0010";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0011> a skos:Concept;
+    skos:prefLabel "A kaart - BIVR - Tijdelijk verblijf"@nl;
+    skos:notation "0011";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0012> a skos:Concept;
+    skos:prefLabel "B kaart - BIVR"@nl;
+    skos:notation "0012";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0013> a skos:Concept;
+    skos:prefLabel "C kaart - Identiteitskaart voor vreemdeling"@nl;
+    skos:notation "0013";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0014> a skos:Concept;
+    skos:prefLabel "D kaart - EU - langdurig ingezetene"@nl;
+    skos:notation "0014";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0015> a skos:Concept;
+    skos:prefLabel "E kaart - Verklaring van inschrijving"@nl;
+    skos:notation "0015";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0016> a skos:Concept;
+    skos:prefLabel "E+ kaart - Document ter staving van duurzaam verblijf"@nl;
+    skos:notation "0016";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0017> a skos:Concept;
+    skos:prefLabel "F kaart - Verblijfskaart van een familielid van een EU-burger"@nl;
+    skos:notation "0017";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0018> a skos:Concept;
+    skos:prefLabel "F+ kaart - Duurzame verblijfskaart van familielid EU-burger"@nl;
+    skos:notation "0018";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0019> a skos:Concept;
+    skos:prefLabel "H kaart - Europese blauwe kaart"@nl;
+    skos:notation "0019";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0020> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van vreemdeling"@nl;
+    skos:notation "0020";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0021> a skos:Concept;
+    skos:prefLabel "Verblijfskaart familielid van Unieburger"@nl;
+    skos:notation "0021";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0022> a skos:Concept;
+    skos:prefLabel "Duurzame verblijfskaart familielid van Unieburger"@nl;
+    skos:notation "0022";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0023> a skos:Concept;
+    skos:prefLabel "I kaart - ICT"@nl;
+    skos:notation "0023";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0024> a skos:Concept;
+    skos:prefLabel "J kaart - ICT Mobile"@nl;
+    skos:notation "0024";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0025> a skos:Concept;
+    skos:prefLabel "M kaart - Artikel 50 VEU"@nl;
+    skos:notation "0025";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0026> a skos:Concept;
+    skos:prefLabel "N kaart - Artikel 50 VEU - Grensarbeider"@nl;
+    skos:notation "0026";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0027> a skos:Concept;
+    skos:prefLabel "K kaart - Vestiging"@nl;
+    skos:notation "0027";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0028> a skos:Concept;
+    skos:prefLabel "L kaart - EU - Langdurig ingezetene"@nl;
+    skos:notation "0028";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0029> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie - Tijdelijk model"@nl;
+    skos:definition "Tijdelijke en voorlopige oplossing, ingevoerd op 30 september 2025 in afwachting van het nieuwe attest met code 0037."@nl;
+    skos:notation "0029";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0030> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie"@nl;
+    skos:notation "0030";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0031> a skos:Concept;
+    skos:prefLabel "EU kaart - Inschrijving"@nl;
+    skos:notation "0031";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0032> a skos:Concept;
+    skos:prefLabel "EU+ kaart - Duurzaam verblijf"@nl;
+    skos:notation "0032";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0033> a skos:Concept;
+    skos:prefLabel "A kaart - Beperkt verblijf"@nl;
+    skos:notation "0033";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0034> a skos:Concept;
+    skos:prefLabel "B kaart - Onbeperkt verblijf"@nl;
+    skos:notation "0034";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0035> a skos:Concept;
+    skos:prefLabel "F kaart - Familielid EU - Artikel 10 RL 2004/38/EG"@nl;
+    skos:notation "0035";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0036> a skos:Concept;
+    skos:prefLabel "F+ kaart - Familielid EU - Artikel 20 RL 2004/38/EG"@nl;
+    skos:notation "0036";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0037> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie A.I. (28/09/2026)"@nl;
+    skos:notation "0037";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0040> a skos:Concept;
+    skos:prefLabel "EU-kaart (niet-zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "0040";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0041> a skos:Concept;
+    skos:prefLabel "Verklaring van inschrijving - Bijlage 8"@nl;
+    skos:notation "0041";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0042> a skos:Concept;
+    skos:prefLabel "Document staving duurzaam verblijf"@nl;
+    skos:notation "0042";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0043> a skos:Concept;
+    skos:prefLabel "Bijlage 8ter - Voorlopig document ter staving van de inschrijving"@nl;
+    skos:notation "0043";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0044> a skos:Concept;
+    skos:prefLabel "Bijlage 8quater - Voorlopig document ter staving van het duurzaam verblijf"@nl;
+    skos:notation "0044";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0050> a skos:Concept;
+    skos:prefLabel "Identiteitskaart Belgen in het buitenland"@nl;
+    skos:notation "0050";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0060> a skos:Concept;
+    skos:prefLabel "Identiteitsstuk jonger dan 12 jaar"@nl;
+    skos:notation "0060";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0061> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - EU - Inschrijving - Artikel 8 RL 2004/38/EG"@nl;
+    skos:notation "0061";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0062> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - EU+ - Duurzaam verblijf - Artikel 19 RL 2004/38/EG"@nl;
+    skos:notation "0062";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0063> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - A - Beperkt verblijf"@nl;
+    skos:notation "0063";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0064> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - B - Onbeperkt verblijf"@nl;
+    skos:notation "0064";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0065> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - K - Vestiging"@nl;
+    skos:notation "0065";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0066> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - L - EU - Langdurig ingezetene"@nl;
+    skos:notation "0066";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0067> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - F - Familielid EU - Artikel 10 RL 2004/38/EG"@nl;
+    skos:notation "0067";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0068> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - F+ - Familielid EU - Artikel 20 RL 2004/38/EG"@nl;
+    skos:notation "0068";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0069> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - M - Artikel 50 VEU"@nl;
+    skos:notation "0069";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0070> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs jonger dan 12 jaar"@nl;
+    skos:notation "0070";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0071> a skos:Concept;
+    skos:prefLabel "Elektronisch identiteitsbewijs jonger dan 12 jaar"@nl;
+    skos:notation "0071";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0080> a skos:Concept;
+    skos:prefLabel "EU-kaart (zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "0080";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0090> a skos:Concept;
+    skos:prefLabel "Ander identiteitsbewijs (voor vreemdelingen)"@nl;
+    skos:definition "Deze code is geblokkeerd vanaf 1 juli 2018."@nl;
+    skos:notation "0090";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0091> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart P"@nl;
+    skos:notation "0091";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0092> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart E"@nl;
+    skos:notation "0092";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0093> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart S"@nl;
+    skos:notation "0093";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0094> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart C"@nl;
+    skos:notation "0094";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0095> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart D"@nl;
+    skos:notation "0095";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0100> a skos:Concept;
+    skos:prefLabel "Bijlage 15 - Attest"@nl;
+    skos:definition "Attest dat geregistreerd wordt wanneer het geldt als bewijs van inschrijving in het bevolkings- of vreemdelingenregister."@nl;
+    skos:notation "0100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0110> a skos:Concept;
+    skos:prefLabel "Bijlage 35 - Speciaal verblijfsdocument"@nl;
+    skos:notation "0110";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0120> a skos:Concept;
+    skos:prefLabel "Bijlage 12"@nl;
+    skos:definition "Kan enkel geregistreerd worden voor Belgen ouder dan 11 jaar."@nl;
+    skos:notation "0120";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0121> a skos:Concept;
+    skos:prefLabel "Bijlage 6"@nl;
+    skos:definition "Kan enkel geregistreerd worden voor Belgen tot de leeftijd van 15 jaar."@nl;
+    skos:notation "0121";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0122> a skos:Concept;
+    skos:prefLabel "Bijlage 49 - Attest"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0122";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0123> a skos:Concept;
+    skos:prefLabel "Bijlage 50 - Attest van indiening van een aanvraag voor verlenging van het verblijf"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0123";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0124> a skos:Concept;
+    skos:prefLabel "Bijlage 51 - Voorlopig verblijfsdocument"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0124";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0125> a skos:Concept;
+    skos:prefLabel "Bijlage 56 - Attest voor begunstigden van het terugtrekkingsakkoord - Verblijf"@nl;
+    skos:notation "0125";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0200> a skos:Concept;
+    skos:prefLabel "Voorlopige Identiteitskaart (VIK)"@nl;
+    skos:notation "0200";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/0210> a skos:Concept;
+    skos:prefLabel "Voorlopig Bewijs van Identiteit jonger dan 12 jaar (VIB -12)"@nl;
+    skos:notation "0210";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT195 Identiteitsbewijstype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/00> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs van Belg"@nl;
+    skos:definition "Deze code is niet meer van toepassing vanaf 1 oktober 1990."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/N00> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van Belg - Europees model"@nl;
+    skos:notation "N00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/10> a skos:Concept;
+    skos:prefLabel "Bewijs van inschrijving in het vreemdelingenregister (BIVR)"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/20> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van vreemdeling (IK)"@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/29> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie - Tijdelijk model"@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/30> a skos:Concept;
+    skos:prefLabel "Attest van immatriculatie (AI) (modellen A en B)"@nl;
+    skos:definition "Model B is voorbehouden voor onderdanen van een lidstaat van de Europese Unie en model A is bestemd voor de overige vreemdelingen."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/40> a skos:Concept;
+    skos:prefLabel "EU-kaart (uitgezonderd zelfstandige arbeiders)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/50> a skos:Concept;
+    skos:prefLabel "Identiteitskaart voor Belgen in het buitenland"@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/60> a skos:Concept;
+    skos:prefLabel "Identiteitsstuk voor kinderen jonger dan 12 jaar"@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/70> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs voor kinderen jonger dan 12 jaar"@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/80> a skos:Concept;
+    skos:prefLabel "EU-kaart (voor zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/v1/90> a skos:Concept;
+    skos:prefLabel "Ander identiteitsbewijs (voor een vreemdeling)"@nl;
+    skos:definition "Bijzonder verblijfsbewijs dat dient als verblijfsvergunning of consulaire identiteitskaart. Deze code is geblokkeerd."@nl;
+    skos:notation "90";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT195> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT195"@nl;
+    skos:definition "Codelijst van Informatie Type 195 'Identiteitsbewijs'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT195";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0000> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs van Belg"@nl;
+    skos:notation "0000";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0010> a skos:Concept;
+    skos:prefLabel "Bewijs van inschrijving in het vreemdelingenregister (BIVR)"@nl;
+    skos:notation "0010";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0011> a skos:Concept;
+    skos:prefLabel "A kaart - BIVR - Tijdelijk verblijf"@nl;
+    skos:notation "0011";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0012> a skos:Concept;
+    skos:prefLabel "B kaart - BIVR"@nl;
+    skos:notation "0012";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0013> a skos:Concept;
+    skos:prefLabel "C kaart - Identiteitskaart voor vreemdeling"@nl;
+    skos:notation "0013";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0014> a skos:Concept;
+    skos:prefLabel "D kaart - EU - langdurig ingezetene"@nl;
+    skos:notation "0014";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0015> a skos:Concept;
+    skos:prefLabel "E kaart - Verklaring van inschrijving"@nl;
+    skos:notation "0015";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0016> a skos:Concept;
+    skos:prefLabel "E+ kaart - Document ter staving van duurzaam verblijf"@nl;
+    skos:notation "0016";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0017> a skos:Concept;
+    skos:prefLabel "F kaart - Verblijfskaart van een familielid van een EU-burger"@nl;
+    skos:notation "0017";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0018> a skos:Concept;
+    skos:prefLabel "F+ kaart - Duurzame verblijfskaart van familielid EU-burger"@nl;
+    skos:notation "0018";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0019> a skos:Concept;
+    skos:prefLabel "H kaart - Europese blauwe kaart"@nl;
+    skos:notation "0019";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0020> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van vreemdeling"@nl;
+    skos:notation "0020";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0021> a skos:Concept;
+    skos:prefLabel "Verblijfskaart familielid van Unieburger"@nl;
+    skos:notation "0021";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0022> a skos:Concept;
+    skos:prefLabel "Duurzame verblijfskaart familielid van Unieburger"@nl;
+    skos:notation "0022";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0023> a skos:Concept;
+    skos:prefLabel "I kaart - ICT"@nl;
+    skos:notation "0023";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0024> a skos:Concept;
+    skos:prefLabel "J kaart - ICT Mobile"@nl;
+    skos:notation "0024";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0025> a skos:Concept;
+    skos:prefLabel "M kaart - Artikel 50 VEU"@nl;
+    skos:notation "0025";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0026> a skos:Concept;
+    skos:prefLabel "N kaart - Artikel 50 VEU - Grensarbeider"@nl;
+    skos:notation "0026";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0027> a skos:Concept;
+    skos:prefLabel "K kaart - Vestiging"@nl;
+    skos:notation "0027";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0028> a skos:Concept;
+    skos:prefLabel "L kaart - EU - Langdurig ingezetene"@nl;
+    skos:notation "0028";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0029> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie - Tijdelijk model"@nl;
+    skos:definition "Tijdelijke en voorlopige oplossing, ingevoerd op 30 september 2025 in afwachting van het nieuwe attest met code 0037."@nl;
+    skos:notation "0029";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0030> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie"@nl;
+    skos:notation "0030";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0031> a skos:Concept;
+    skos:prefLabel "EU kaart - Inschrijving"@nl;
+    skos:notation "0031";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0032> a skos:Concept;
+    skos:prefLabel "EU+ kaart - Duurzaam verblijf"@nl;
+    skos:notation "0032";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0033> a skos:Concept;
+    skos:prefLabel "A kaart - Beperkt verblijf"@nl;
+    skos:notation "0033";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0034> a skos:Concept;
+    skos:prefLabel "B kaart - Onbeperkt verblijf"@nl;
+    skos:notation "0034";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0035> a skos:Concept;
+    skos:prefLabel "F kaart - Familielid EU - Artikel 10 RL 2004/38/EG"@nl;
+    skos:notation "0035";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0036> a skos:Concept;
+    skos:prefLabel "F+ kaart - Familielid EU - Artikel 20 RL 2004/38/EG"@nl;
+    skos:notation "0036";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0037> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie A.I. (28/09/2026)"@nl;
+    skos:notation "0037";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0040> a skos:Concept;
+    skos:prefLabel "EU-kaart (niet-zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "0040";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0041> a skos:Concept;
+    skos:prefLabel "Verklaring van inschrijving - Bijlage 8"@nl;
+    skos:notation "0041";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0042> a skos:Concept;
+    skos:prefLabel "Document staving duurzaam verblijf"@nl;
+    skos:notation "0042";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0043> a skos:Concept;
+    skos:prefLabel "Bijlage 8ter - Voorlopig document ter staving van de inschrijving"@nl;
+    skos:notation "0043";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0044> a skos:Concept;
+    skos:prefLabel "Bijlage 8quater - Voorlopig document ter staving van het duurzaam verblijf"@nl;
+    skos:notation "0044";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0050> a skos:Concept;
+    skos:prefLabel "Identiteitskaart Belgen in het buitenland"@nl;
+    skos:notation "0050";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0060> a skos:Concept;
+    skos:prefLabel "Identiteitsstuk jonger dan 12 jaar"@nl;
+    skos:notation "0060";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0061> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - EU - Inschrijving - Artikel 8 RL 2004/38/EG"@nl;
+    skos:notation "0061";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0062> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - EU+ - Duurzaam verblijf - Artikel 19 RL 2004/38/EG"@nl;
+    skos:notation "0062";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0063> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - A - Beperkt verblijf"@nl;
+    skos:notation "0063";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0064> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - B - Onbeperkt verblijf"@nl;
+    skos:notation "0064";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0065> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - K - Vestiging"@nl;
+    skos:notation "0065";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0066> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - L - EU - Langdurig ingezetene"@nl;
+    skos:notation "0066";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0067> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - F - Familielid EU - Artikel 10 RL 2004/38/EG"@nl;
+    skos:notation "0067";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0068> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - F+ - Familielid EU - Artikel 20 RL 2004/38/EG"@nl;
+    skos:notation "0068";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0069> a skos:Concept;
+    skos:prefLabel "Jonger dan 12 jaar - M - Artikel 50 VEU"@nl;
+    skos:notation "0069";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0070> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs jonger dan 12 jaar"@nl;
+    skos:notation "0070";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0071> a skos:Concept;
+    skos:prefLabel "Elektronisch identiteitsbewijs jonger dan 12 jaar"@nl;
+    skos:notation "0071";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0080> a skos:Concept;
+    skos:prefLabel "EU-kaart (zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "0080";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0090> a skos:Concept;
+    skos:prefLabel "Ander identiteitsbewijs (voor vreemdelingen)"@nl;
+    skos:definition "Deze code is geblokkeerd vanaf 1 juli 2018."@nl;
+    skos:notation "0090";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0091> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart P"@nl;
+    skos:notation "0091";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0092> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart E"@nl;
+    skos:notation "0092";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0093> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart S"@nl;
+    skos:notation "0093";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0094> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart C"@nl;
+    skos:notation "0094";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0095> a skos:Concept;
+    skos:prefLabel "Bijzondere identiteitskaart D"@nl;
+    skos:notation "0095";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0100> a skos:Concept;
+    skos:prefLabel "Bijlage 15 - Attest"@nl;
+    skos:definition "Attest dat geregistreerd wordt wanneer het geldt als bewijs van inschrijving in het bevolkings- of vreemdelingenregister."@nl;
+    skos:notation "0100";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0110> a skos:Concept;
+    skos:prefLabel "Bijlage 35 - Speciaal verblijfsdocument"@nl;
+    skos:notation "0110";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0120> a skos:Concept;
+    skos:prefLabel "Bijlage 12"@nl;
+    skos:definition "Kan enkel geregistreerd worden voor Belgen ouder dan 11 jaar."@nl;
+    skos:notation "0120";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0121> a skos:Concept;
+    skos:prefLabel "Bijlage 6"@nl;
+    skos:definition "Kan enkel geregistreerd worden voor Belgen tot de leeftijd van 15 jaar."@nl;
+    skos:notation "0121";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0122> a skos:Concept;
+    skos:prefLabel "Bijlage 49 - Attest"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0122";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0123> a skos:Concept;
+    skos:prefLabel "Bijlage 50 - Attest van indiening van een aanvraag voor verlenging van het verblijf"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0123";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0124> a skos:Concept;
+    skos:prefLabel "Bijlage 51 - Voorlopig verblijfsdocument"@nl;
+    skos:definition "Bijlage gecreëerd door het koninklijk besluit van 12 november 2018 betreffende de gecombineerde vergunning (werk en verblijf)."@nl;
+    skos:notation "0124";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0125> a skos:Concept;
+    skos:prefLabel "Bijlage 56 - Attest voor begunstigden van het terugtrekkingsakkoord - Verblijf"@nl;
+    skos:notation "0125";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0200> a skos:Concept;
+    skos:prefLabel "Voorlopige Identiteitskaart (VIK)"@nl;
+    skos:notation "0200";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/0210> a skos:Concept;
+    skos:prefLabel "Voorlopig Bewijs van Identiteit jonger dan 12 jaar (VIB -12)"@nl;
+    skos:notation "0210";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT195 Identiteitsbewijstype'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/00> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs van Belg"@nl;
+    skos:definition "Deze code is niet meer van toepassing vanaf 1 oktober 1990."@nl;
+    skos:notation "00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/N00> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van Belg - Europees model"@nl;
+    skos:notation "N00";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/10> a skos:Concept;
+    skos:prefLabel "Bewijs van inschrijving in het vreemdelingenregister (BIVR)"@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/20> a skos:Concept;
+    skos:prefLabel "Identiteitskaart van vreemdeling (IK)"@nl;
+    skos:notation "20";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/29> a skos:Concept;
+    skos:prefLabel "Attest van Immatriculatie - Tijdelijk model"@nl;
+    skos:notation "29";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/30> a skos:Concept;
+    skos:prefLabel "Attest van immatriculatie (AI) (modellen A en B)"@nl;
+    skos:definition "Model B is voorbehouden voor onderdanen van een lidstaat van de Europese Unie en model A is bestemd voor de overige vreemdelingen."@nl;
+    skos:notation "30";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/40> a skos:Concept;
+    skos:prefLabel "EU-kaart (uitgezonderd zelfstandige arbeiders)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "40";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/50> a skos:Concept;
+    skos:prefLabel "Identiteitskaart voor Belgen in het buitenland"@nl;
+    skos:notation "50";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/60> a skos:Concept;
+    skos:prefLabel "Identiteitsstuk voor kinderen jonger dan 12 jaar"@nl;
+    skos:notation "60";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/70> a skos:Concept;
+    skos:prefLabel "Identiteitsbewijs voor kinderen jonger dan 12 jaar"@nl;
+    skos:notation "70";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/80> a skos:Concept;
+    skos:prefLabel "EU-kaart (voor zelfstandigen)"@nl;
+    skos:definition "Deze code is geblokkeerd."@nl;
+    skos:notation "80";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/concept/IT195/Identiteitsbewijstype/90> a skos:Concept;
+    skos:prefLabel "Ander identiteitsbewijs (voor een vreemdeling)"@nl;
+    skos:definition "Bijzonder verblijfsbewijs dat dient als verblijfsvergunning of consulaire identiteitskaart. Deze code is geblokkeerd."@nl;
+    skos:notation "90";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT195/Identiteitsbewijstype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT195>.

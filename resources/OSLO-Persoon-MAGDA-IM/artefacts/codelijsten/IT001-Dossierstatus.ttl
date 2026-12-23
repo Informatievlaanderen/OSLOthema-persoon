@@ -1,313 +1,314 @@
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
 <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT001 Dossierstatus types (v1)"@nl;
     skos:definition "Codelijst van de dossierstatus types in Informatie Type 001 'Gemeente van verblijf'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
     skos:notation "Dossierstatus-v1".
 <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT001 Dossierstatus types"@nl;
     skos:definition "Codelijst van de dossierstatus types in Informatie Type 001 'Gemeente van verblijf'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001>;
-    skos:notation "Dossierstatus".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT001>;
+    skos:notation "Dossierstatus";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/00992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "De persoon is afgevoerd naar het buitenland."@nl;
+    skos:notation "00992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "00992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "De persoon is afgevoerd naar het buitenland."@nl;
+    skos:notation "992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99990> a skos:Concept;
     skos:prefLabel "Overleden"@nl;
     skos:definition "De persoon is overleden."@nl;
+    skos:notation "99990";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99990".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99991> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege (ambtsbehalve schrapping)"@nl;
     skos:definition "Het dossier is afgevoerd van ambtswege (ambtsbehalve schrapping)."@nl;
+    skos:notation "99991";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99991".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "Het dossier is afgevoerd van ambtswege in het buitenland."@nl;
+    skos:notation "99992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99993> a skos:Concept;
     skos:prefLabel "Schrapping - einde functies"@nl;
     skos:definition "Het dossier van de persoon is geschrapt omdat het niet meer van toepassing is."@nl;
+    skos:notation "99993";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99993".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier"@nl;
     skos:definition "Het dossier van de persoon is geannuleerd."@nl;
+    skos:notation "99994";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-00> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Verworpen rechtsvaardiging"@nl;
     skos:definition "Dossier geannuleerd met verworpen rechtvaardiging."@nl;
+    skos:notation "99994-00";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-00".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-01> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Voldoet niet aan inschrijvingsvoorwaarden"@nl;
     skos:definition "Dossier geannuleerd omdat de persoon niet voldoet aan de inschrijvingsvoorwaarden."@nl;
+    skos:notation "99994-01";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-01".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-02> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Fout in geboortedatum of geslacht"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum of betreffende het geslacht bij de verzameling (geblokkeerd 07.04.2020 – zie codes 08, 09 of 10)"@nl;
+    skos:notation "99994-02";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-02".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-03> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Dubbele INSZ"@nl;
     skos:definition "Dossier geannuleerd omdat er bestaan twee identificatienummers voor dezelfde persoon."@nl;
+    skos:notation "99994-03";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-03".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-04> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Programmafout"@nl;
     skos:definition "Dossier geannuleerd door een verzameling van meerdere dossiers per vergissing (programmafout)."@nl;
+    skos:notation "99994-04";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-04".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-05> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslachtsverandering"@nl;
     skos:definition "Dossier geannuleerd omdat de persoon veranderde van geslacht waarvoor er een nieuw dossier is aangemaakt of een bestaand dossier is hernomen."@nl;
+    skos:notation "99994-05";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-05".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-06> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Incorrecte identiteit"@nl;
     skos:definition "Dossier geannuleerd omdat de indentiteit is incorrect ingegeven."@nl;
+    skos:notation "99994-06";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-06".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-07> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Stopzetting schijnrelatie"@nl;
     skos:definition "Dossier geannuleerd door stopzetting procedure schijnrelatie."@nl;
+    skos:notation "99994-07";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-07".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-08> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geboortedatum fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum bij de verzameling."@nl;
+    skos:notation "99994-08";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-08".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-09> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslacht fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout betreffende het geslacht bij de verzameling."@nl;
+    skos:notation "99994-09";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-09".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99994-10> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslacht en geboortedatum fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum en betreffende het geslacht bij de verzameling."@nl;
+    skos:notation "99994-10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99994-10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99995> a skos:Concept;
     skos:prefLabel "Vrijgesteld van inschrijving"@nl;
     skos:definition "De persoon is vrijgesteld van inschrijving."@nl;
+    skos:notation "99995";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99995".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99996> a skos:Concept;
     skos:prefLabel "Afwezig verklaard"@nl;
     skos:definition "De persoon is afwezig verklaard."@nl;
+    skos:notation "99996";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99996".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99997> a skos:Concept;
     skos:prefLabel "Afvoering - verlies van het recht op verblijf"@nl;
     skos:definition "De persoon verloor het recht op verblijf."@nl;
+    skos:notation "99997";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99997".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/99998> a skos:Concept;
     skos:prefLabel "Afvoering - geen recht op inschrijving"@nl;
     skos:definition "De persoon heeft geen recht op inschrijving."@nl;
+    skos:notation "99998";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "99998".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/21099> a skos:Concept;
     skos:prefLabel "Dienst vreemdelingenzaken"@nl;
     skos:definition "De persoon is gecollecteerd door de Dienst Vreemdelingenzaken in het wachtregister."@nl;
+    skos:notation "21099";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "21099".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/v1/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT001 Dossierstatus'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT001> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT001"@nl;
     skos:definition "Codelijst van Informatie Type 001 'Gemeente van verblijf'."@nl;
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT001".
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT001";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/00992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "De persoon is afgevoerd naar het buitenland."@nl;
+    skos:notation "00992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "00992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "De persoon is afgevoerd naar het buitenland."@nl;
+    skos:notation "992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99990> a skos:Concept;
     skos:prefLabel "Overleden"@nl;
     skos:definition "De persoon is overleden."@nl;
+    skos:notation "99990";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99990".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99991> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege (ambtsbehalve schrapping)"@nl;
     skos:definition "Het dossier is afgevoerd van ambtswege (ambtsbehalve schrapping)."@nl;
+    skos:notation "99991";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99991".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99992> a skos:Concept;
     skos:prefLabel "Afvoering van ambtswege in het buitenland"@nl;
     skos:definition "Het dossier is afgevoerd van ambtswege in het buitenland."@nl;
+    skos:notation "99992";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99992".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99993> a skos:Concept;
     skos:prefLabel "Schrapping - einde functies"@nl;
     skos:definition "Het dossier van de persoon is geschrapt omdat het niet meer van toepassing is."@nl;
+    skos:notation "99993";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99993".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier"@nl;
     skos:definition "Het dossier van de persoon is geannuleerd."@nl;
+    skos:notation "99994";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-00> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Verworpen rechtsvaardiging"@nl;
     skos:definition "Dossier geannuleerd met verworpen rechtvaardiging."@nl;
+    skos:notation "99994-00";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-00".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-01> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Voldoet niet aan inschrijvingsvoorwaarden"@nl;
     skos:definition "Dossier geannuleerd omdat de persoon niet voldoet aan de inschrijvingsvoorwaarden."@nl;
+    skos:notation "99994-01";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-01".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-02> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Fout in geboortedatum of geslacht"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum of betreffende het geslacht bij de verzameling (geblokkeerd 07.04.2020 – zie codes 08, 09 of 10)"@nl;
+    skos:notation "99994-02";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-02".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-03> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Dubbele INSZ"@nl;
     skos:definition "Dossier geannuleerd omdat er bestaan twee identificatienummers voor dezelfde persoon."@nl;
+    skos:notation "99994-03";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-03".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-04> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Programmafout"@nl;
     skos:definition "Dossier geannuleerd door een verzameling van meerdere dossiers per vergissing (programmafout)."@nl;
+    skos:notation "99994-04";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-04".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-05> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslachtsverandering"@nl;
     skos:definition "Dossier geannuleerd omdat de persoon veranderde van geslacht waarvoor er een nieuw dossier is aangemaakt of een bestaand dossier is hernomen."@nl;
+    skos:notation "99994-05";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-05".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-06> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Incorrecte identiteit"@nl;
     skos:definition "Dossier geannuleerd omdat de indentiteit is incorrect ingegeven."@nl;
+    skos:notation "99994-06";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-06".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-07> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Stopzetting schijnrelatie"@nl;
     skos:definition "Dossier geannuleerd door stopzetting procedure schijnrelatie."@nl;
+    skos:notation "99994-07";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-07".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-08> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geboortedatum fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum bij de verzameling."@nl;
+    skos:notation "99994-08";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-08".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-09> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslacht fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout betreffende het geslacht bij de verzameling."@nl;
+    skos:notation "99994-09";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-09".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99994-10> a skos:Concept;
     skos:prefLabel "Geannuleerd dossier - Geslacht en geboortedatum fout verzameld"@nl;
     skos:definition "Dossier geannuleerd door fout in de geboortedatum en betreffende het geslacht bij de verzameling."@nl;
+    skos:notation "99994-10";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99994-10".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99995> a skos:Concept;
     skos:prefLabel "Vrijgesteld van inschrijving"@nl;
     skos:definition "De persoon is vrijgesteld van inschrijving."@nl;
+    skos:notation "99995";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99995".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99996> a skos:Concept;
     skos:prefLabel "Afwezig verklaard"@nl;
     skos:definition "De persoon is afwezig verklaard."@nl;
+    skos:notation "99996";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99996".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99997> a skos:Concept;
     skos:prefLabel "Afvoering - verlies van het recht op verblijf"@nl;
     skos:definition "De persoon verloor het recht op verblijf."@nl;
+    skos:notation "99997";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99997".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99998> a skos:Concept;
     skos:prefLabel "Afvoering - geen recht op inschrijving"@nl;
     skos:definition "De persoon heeft geen recht op inschrijving."@nl;
+    skos:notation "99998";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "99998".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/21099> a skos:Concept;
     skos:prefLabel "Dienst vreemdelingenzaken"@nl;
     skos:definition "De persoon is gecollecteerd door de Dienst Vreemdelingenzaken in het wachtregister."@nl;
+    skos:notation "21099";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "21099".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT001 Dossierstatus'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>;
-    skos:notation "UITZONDERING".
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT001/Dossierstatus>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
-    skos:notation "MAGDA-Persoon".
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT001>.

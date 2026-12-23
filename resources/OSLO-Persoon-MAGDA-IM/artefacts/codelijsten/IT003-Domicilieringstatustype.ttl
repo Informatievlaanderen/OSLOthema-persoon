@@ -1,0 +1,158 @@
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+
+<https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003 Domicilieringstatustype types (v1)"@nl;
+    skos:definition "Codelijst van de types bepaling van de hoofdverblijfplaats in Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:notation "Domicilieringstatustype-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003 Domicilieringstatustype types"@nl;
+    skos:definition "Codelijst van de types bepaling van de hoofdverblijfplaats in Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT003>;
+    skos:notation "Domicilieringstatustype";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/01> a skos:Concept;
+    skos:prefLabel "Verzoeker verblijft op het adres"@nl;
+    skos:definition "Het onderzoek van de gemeente bevestigt dat de asielzoeker werkelijk verblijft op het adres vermeld in IT001 en IT020."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/02> a skos:Concept;
+    skos:prefLabel "Verzoeker verblijft niet op het adres"@nl;
+    skos:definition "Uit het onderzoek van de gemeente blijkt dat de asielzoeker niet werkelijk verblijft op het adres vermeld in IT001 en IT020."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/03> a skos:Concept;
+    skos:prefLabel "Verblijfscontrole aan de gang"@nl;
+    skos:definition "De woonstcontrole van de EU-burger is nog lopende na de inschrijving in het wachtregister."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/04> a skos:Concept;
+    skos:prefLabel "Verblijfscontrole negatief"@nl;
+    skos:definition "De woonstcontrole van de EU-burger is negatief, waardoor de persoon niet in het vreemdelingenregister wordt ingeschreven."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/06> a skos:Concept;
+    skos:prefLabel "Inreisverbod"@nl;
+    skos:definition "De beslissing tot verwijdering van de vreemdeling gaat gepaard met een inreisverbod voor een bepaalde duur."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/07> a skos:Concept;
+    skos:prefLabel "Ononderbroken verblijf"@nl;
+    skos:definition "Het ononderbroken verblijf van de persoon in België is erkend, ondanks een eerdere afvoering uit de registers of verlies van het recht op verblijf."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/08> a skos:Concept;
+    skos:prefLabel "Vermoedelijk overleden"@nl;
+    skos:definition "De persoon is vermoedelijk overleden op basis van de informatie van de Kruispuntbank van de Sociale Zekerheid in IT046."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/09> a skos:Concept;
+    skos:prefLabel "Voorstel afvoering van ambtswege"@nl;
+    skos:definition "De gemeente heeft de procedure tot afvoering van ambtswege opgestart."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/10> a skos:Concept;
+    skos:prefLabel "Voorstel tot ambtshalve inschrijving"@nl;
+    skos:definition "De gemeente heeft een voorstel tot ambtshalve inschrijving geregistreerd."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/11> a skos:Concept;
+    skos:prefLabel "Beslissing tot ambtshalve inschrijving"@nl;
+    skos:definition "Het gemeentecollege heeft beslist om de persoon ambtshalve in te schrijven."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT003 Domicilieringstatustype types'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype/v1>.
+<https://data.vlaanderen.be/id/conceptscheme/IT003> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT003"@nl;
+    skos:definition "Codelijst van Informatie Type 003 'Bepaling van de hoofdverblijfplaats'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
+    skos:notation "IT003";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/01> a skos:Concept;
+    skos:prefLabel "Verzoeker verblijft op het adres"@nl;
+    skos:definition "Het onderzoek van de gemeente bevestigt dat de asielzoeker werkelijk verblijft op het adres vermeld in IT001 en IT020."@nl;
+    skos:notation "01";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/02> a skos:Concept;
+    skos:prefLabel "Verzoeker verblijft niet op het adres"@nl;
+    skos:definition "Uit het onderzoek van de gemeente blijkt dat de asielzoeker niet werkelijk verblijft op het adres vermeld in IT001 en IT020."@nl;
+    skos:notation "02";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/03> a skos:Concept;
+    skos:prefLabel "Verblijfscontrole aan de gang"@nl;
+    skos:definition "De woonstcontrole van de EU-burger is nog lopende na de inschrijving in het wachtregister."@nl;
+    skos:notation "03";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/04> a skos:Concept;
+    skos:prefLabel "Verblijfscontrole negatief"@nl;
+    skos:definition "De woonstcontrole van de EU-burger is negatief, waardoor de persoon niet in het vreemdelingenregister wordt ingeschreven."@nl;
+    skos:notation "04";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/06> a skos:Concept;
+    skos:prefLabel "Inreisverbod"@nl;
+    skos:definition "De beslissing tot verwijdering van de vreemdeling gaat gepaard met een inreisverbod voor een bepaalde duur."@nl;
+    skos:notation "06";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/07> a skos:Concept;
+    skos:prefLabel "Ononderbroken verblijf"@nl;
+    skos:definition "Het ononderbroken verblijf van de persoon in België is erkend, ondanks een eerdere afvoering uit de registers of verlies van het recht op verblijf."@nl;
+    skos:notation "07";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/08> a skos:Concept;
+    skos:prefLabel "Vermoedelijk overleden"@nl;
+    skos:definition "De persoon is vermoedelijk overleden op basis van de informatie van de Kruispuntbank van de Sociale Zekerheid in IT046."@nl;
+    skos:notation "08";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/09> a skos:Concept;
+    skos:prefLabel "Voorstel afvoering van ambtswege"@nl;
+    skos:definition "De gemeente heeft de procedure tot afvoering van ambtswege opgestart."@nl;
+    skos:notation "09";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/10> a skos:Concept;
+    skos:prefLabel "Voorstel tot ambtshalve inschrijving"@nl;
+    skos:definition "De gemeente heeft een voorstel tot ambtshalve inschrijving geregistreerd."@nl;
+    skos:notation "10";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/11> a skos:Concept;
+    skos:prefLabel "Beslissing tot ambtshalve inschrijving"@nl;
+    skos:definition "Het gemeentecollege heeft beslist om de persoon ambtshalve in te schrijven."@nl;
+    skos:notation "11";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/concept/IT003/Domicilieringstatustype/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT003 Domicilieringstatustype types'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT003/Domicilieringstatustype>.
+<https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
+    skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
+    skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
+    skos:notation "MAGDA-Persoon";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT003>.
