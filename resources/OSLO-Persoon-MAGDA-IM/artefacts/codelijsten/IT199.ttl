@@ -12,12 +12,12 @@
     skos:definition "Codelijst van Informatie Type 199 'Paspoort (Belg)'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
     skos:notation "IT199";
-    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>, <https://data.vlaanderen.be/id/conceptscheme/IT199/CodeTot2002>, <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
-<https://data.vlaanderen.be/id/conceptscheme/IT199/CodeTot2002> a skos:ConceptScheme;
-    skos:prefLabel "Codelijst IT199 Code paspoort (tot 1 april 2002)"@nl;
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>, <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>, <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype>.
+<https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort (tot 1 april 2002)"@nl;
     skos:definition "Codelijst van de codes die aangeven of het gaat om een afgifte, een vervanging of een aanvulling volgens de structuur van vóór 1 april 2002 in Informatie Type 199 'Paspoort (Belg)'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
-    skos:notation "CodeTot2002".
+    skos:notation "StatusTot2002".
 <https://data.vlaanderen.be/id/conceptscheme/IT199/Paspoorttype> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT199 Paspoorttype"@nl;
     skos:definition "Codelijst van de paspoorttypes op basis van de initialen van het paspoortnummer in Informatie Type 199 'Paspoort (Belg)'."@nl;

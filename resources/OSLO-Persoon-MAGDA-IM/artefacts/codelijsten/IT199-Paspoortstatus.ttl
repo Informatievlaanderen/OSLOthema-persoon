@@ -65,29 +65,12 @@
     skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
     skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
-<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/0> a skos:Concept;
-    skos:prefLabel "Afgifte"@nl;
-    skos:notation "0";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
-<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/5> a skos:Concept;
-    skos:prefLabel "Vervanging"@nl;
-    skos:definition "Vervanging naar aanleiding van een diefstal, verlies of beschadiging."@nl;
-    skos:notation "5";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
-<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/6> a skos:Concept;
-    skos:prefLabel "Aanvulling"@nl;
-    skos:definition "Aanvulling op een geldig paspoort. Het aanvullend paspoort is sinds 1 april 2002 afgeschaft."@nl;
-    skos:notation "6";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status/v1>.
 <https://data.vlaanderen.be/id/conceptscheme/IT199> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT199"@nl;
     skos:definition "Codelijst van Informatie Type 199 'Paspoort (Belg)'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
     skos:notation "IT199";
-    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>, <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>.
 <https://data.vlaanderen.be/id/concept/IT199/Status/0> a skos:Concept;
     skos:prefLabel "Aflevering"@nl;
     skos:definition "Het paspoort is uitgereikt aan de burger."@nl;
@@ -140,23 +123,63 @@
     skos:notation "UITZONDERING";
     skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
     skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+<https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort (tot 1 april 2002) (v1)"@nl;
+    skos:definition "Codelijst van de codes die aangeven of het gaat om een afgifte, een vervanging of een aanvulling volgens de structuur van vóór 1 april 2002 in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>;
+    skos:notation "StatusTot2002-v1".
+<https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT199 Status paspoort (tot 1 april 2002)"@nl;
+    skos:definition "Codelijst van de codes die aangeven of het gaat om een afgifte, een vervanging of een aanvulling volgens de structuur van vóór 1 april 2002 in Informatie Type 199 'Paspoort (Belg)'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT199>;
+    skos:notation "StatusTot2002";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>.
 <https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/0> a skos:Concept;
     skos:prefLabel "Afgifte"@nl;
     skos:notation "0";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>.
 <https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/5> a skos:Concept;
     skos:prefLabel "Vervanging"@nl;
     skos:definition "Vervanging naar aanleiding van een diefstal, verlies of beschadiging."@nl;
     skos:notation "5";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>.
 <https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/6> a skos:Concept;
     skos:prefLabel "Aanvulling"@nl;
     skos:definition "Aanvulling op een geldig paspoort. Het aanvullend paspoort is sinds 1 april 2002 afgeschaft."@nl;
     skos:notation "6";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/Status>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/v1/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Status paspoort (tot 1 april 2002)'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002/v1>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/0> a skos:Concept;
+    skos:prefLabel "Afgifte"@nl;
+    skos:notation "0";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/5> a skos:Concept;
+    skos:prefLabel "Vervanging"@nl;
+    skos:definition "Vervanging naar aanleiding van een diefstal, verlies of beschadiging."@nl;
+    skos:notation "5";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/6> a skos:Concept;
+    skos:prefLabel "Aanvulling"@nl;
+    skos:definition "Aanvulling op een geldig paspoort. Het aanvullend paspoort is sinds 1 april 2002 afgeschaft."@nl;
+    skos:notation "6";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>.
+<https://data.vlaanderen.be/id/concept/IT199/StatusTot2002/UITZONDERING> a skos:Concept;
+    skos:prefLabel "Onbekende code"@nl;
+    skos:definition "De code is nog niet gekend bij MAGDA voor 'IT199 Status paspoort (tot 1 april 2002)'. Contacteer MAGDA via de Servicedesk."@nl;
+    skos:notation "UITZONDERING";
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT199/StatusTot2002>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;

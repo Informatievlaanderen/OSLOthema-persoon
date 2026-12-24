@@ -5,9 +5,9 @@
 <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype/v1> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT021 Rol gedeeld verblijf (v1)"@nl;
     skos:definition "Codelijst van de rollen van de persoon in Informatie Type 021 'Gedeeld verblijf'."@nl;
-    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>;
     skos:notation "Roltype-v1".
-<https://data.vlaanderen.be/id/conceptscheme/IT021/Rol> a skos:ConceptScheme;
+<https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT021 Rol gedeeld verblijf"@nl;
     skos:definition "Codelijst van de rollen van de persoon in Informatie Type 021 'Gedeeld verblijf'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT021>;
@@ -36,25 +36,25 @@
     skos:definition "Codelijst van Informatie Type 021 'Gedeeld verblijf'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
     skos:notation "IT021";
-    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>.
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>.
 <https://data.vlaanderen.be/id/concept/IT021/Roltype/01> a skos:Concept;
     skos:prefLabel "Gehuisvest kind"@nl;
     skos:definition "Het kind wordt gehuisvest door de persoon van wie het Rijksregisternummer vermeld is in IT021."@nl;
     skos:notation "01";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>.
 <https://data.vlaanderen.be/id/concept/IT021/Roltype/02> a skos:Concept;
     skos:prefLabel "Huisvesting verlenende ouder"@nl;
     skos:definition "De persoon is de huisvesting verlenende ouder van het kind dat vermeld is in IT021."@nl;
     skos:notation "02";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>.
 <https://data.vlaanderen.be/id/concept/IT021/Roltype/UITZONDERING> a skos:Concept;
     skos:prefLabel "Onbekende code"@nl;
     skos:definition "De code is nog niet gekend bij MAGDA voor 'IT021 Rol gedeeld verblijf'. Contacteer MAGDA via de Servicedesk."@nl;
     skos:notation "UITZONDERING";
-    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>;
-    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Rol>.
+    skos:inScheme <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>;
+    skos:topConceptOf <https://data.vlaanderen.be/id/conceptscheme/IT021/Roltype>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;

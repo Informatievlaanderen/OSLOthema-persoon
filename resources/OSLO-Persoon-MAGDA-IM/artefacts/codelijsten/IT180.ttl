@@ -2,11 +2,17 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
 
+<https://data.vlaanderen.be/id/conceptscheme/IT180/CertificaatStatus> a skos:ConceptScheme;
+    skos:prefLabel "Codelijst IT180 Certificaatstatus"@nl;
+    skos:definition "Codelijst van de aanduidingen of een certificaat aanwezig is in Informatie Type 180 'Bestaan van het identiteits- en handtekenings-certificaat'."@nl;
+    dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/IT180>;
+    skos:notation "CertificaatStatus".
 <https://data.vlaanderen.be/id/conceptscheme/IT180> a skos:ConceptScheme;
     skos:prefLabel "Codelijst IT180"@nl;
     skos:definition "Codelijst van Informatie Type 180 'Bestaan van het identiteits- en handtekenings-certificaat'."@nl;
     dcterms:isPartOf <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon>;
-    skos:notation "IT180".
+    skos:notation "IT180";
+    dcterms:hasPart <https://data.vlaanderen.be/id/conceptscheme/IT180/CertificaatStatus>.
 <https://data.vlaanderen.be/id/conceptscheme/MAGDA/Persoon> a skos:ConceptScheme;
     skos:prefLabel "Codelijsten Implementatiemodel MAGDA Persoon"@nl;
     skos:definition "Codelijsten toegepast in de implementatie van Persoon bij MAGDA volgens het Implementatiemodel MAGDA Persoon."@nl;
